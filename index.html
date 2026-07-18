@@ -1,0 +1,4282 @@
+<!DOCTYPE html>
+<html lang="ru">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Техническое задание — Frontend | Церковь «Ковчег»</title>
+
+  <meta name="description" content="Полное техническое задание по разработке Frontend сайта Церкви «Ковчег».">
+
+  <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+
+  <header class="site-header">
+    <div class="reading-progress" aria-hidden="true"><span id="readingProgressBar"></span></div>
+  
+    <div class="container">
+  
+      <div class="site-header__content">
+  
+        <a href="#cover" class="site-logo">
+          ТЗ Frontend
+        </a>
+  
+        <button class="menu-button" id="menuButton" aria-label="Открыть оглавление" aria-expanded="false"
+          aria-controls="table-of-contents">
+  
+          ☰
+  
+        </button>
+  
+      </div>
+  
+    </div>
+  
+  </header>
+
+  <main>
+
+    <section class="project-cover" id="cover">
+    
+      <div class="container">
+    
+        <div class="project-cover__content">
+    
+          <div class="project-cover__text">
+    
+            <p class="project-cover__eyebrow">
+              Техническое задание
+            </p>
+    
+            <h1 class="project-cover__title">
+              Frontend сайта Церкви «Ковчег»
+            </h1>
+    
+            <p class="project-cover__description">
+              Одностраничное представление полного технического задания
+              с описанием структуры, дизайна и пользовательских страниц сайта.
+            </p>
+    
+            <a class="project-cover__button" href="#table-of-contents">
+              Перейти к оглавлению
+            </a>
+    
+          </div>
+    
+          <figure class="project-cover__image-wrapper">
+    
+            <img class="project-cover__image" src="images/01_oblozhka_proekta.jpg"
+              alt="Обложка проекта frontend сайта Церкви Ковчег" width="1600" height="900" fetchpriority="high">
+    
+          </figure>
+    
+        </div>
+    
+      </div>
+    
+    </section>
+
+    <div class="documentation-layout">
+
+    <nav class="table-of-contents" id="table-of-contents" aria-label="Оглавление документа">
+    
+      <div class="container">
+    
+        <div class="table-of-contents__inner">
+    
+          <div class="table-of-contents__header">
+    
+            <p class="table-of-contents__eyebrow">
+              Навигация по документу
+            </p>
+    
+            <h2 class="table-of-contents__title">
+              Оглавление
+            </h2>
+    
+            <p class="table-of-contents__description">
+              Выберите нужный раздел, чтобы быстро перейти к его описанию.
+            </p>
+    
+          </div>
+    
+          <ol class="table-of-contents__list">
+    
+            <li>
+              <a href="#introduction">
+                Введение
+              </a>
+            </li>
+    
+            <li>
+              <a href="#site-structure">
+                Общая структура сайта
+              </a>
+            </li>
+    
+            <li>
+              <a href="#design-concept">
+                Общий дизайн сайта
+              </a>
+            </li>
+    
+            <li>
+              <a href="#home-page">
+                Главная страница
+              </a>
+            </li>
+    
+            <li>
+              <a href="#site-header-section">
+                Шапка сайта и главное меню
+              </a>
+            </li>
+    
+            <li>
+              <a href="#about-church">
+                Раздел «О церкви»
+              </a>
+            </li>
+    
+            <li>
+              <a href="#ministries">
+                Раздел «Служения»
+              </a>
+            </li>
+    
+            <li>
+              <a href="#news">
+                Раздел «Новости»
+              </a>
+            </li>
+    
+            <li>
+              <a href="#events">
+                Раздел «События»
+              </a>
+            </li>
+    
+            <li>
+              <a href="#sermons">
+                Раздел «Проповеди»
+              </a>
+            </li>
+    
+            <li>
+              <a href="#broadcasts">
+                Раздел «Трансляции»
+              </a>
+            </li>
+    
+            <li>
+              <a href="#schedule">
+                Раздел «Расписание»
+              </a>
+            </li>
+    
+            <li>
+              <a href="#donations">
+                Раздел «Пожертвования»
+              </a>
+            </li>
+    
+            <li>
+              <a href="#prayer-needs">
+                Раздел «Молитвенные нужды»
+              </a>
+            </li>
+    
+            <li>
+              <a href="#contacts">
+                Раздел «Контакты»
+              </a>
+            </li>
+    
+            <li>
+              <a href="#search">
+                Поиск по сайту
+              </a>
+            </li>
+    
+            <li>
+              <a href="#additional-pages">
+                Дополнительные страницы
+              </a>
+            </li>
+    
+            <li>
+              <a href="#site-footer-section">
+                Подвал сайта
+              </a>
+            </li>
+    
+          </ol>
+    
+        </div>
+    
+      </div>
+    
+    </nav>
+
+    <section class="content" id="content">
+    
+      <div class="container">
+    
+        <article class="document">
+    
+          <!-- Введение -->
+          <section class="document-section" id="introduction">
+          
+            <header class="document-section__header">
+          
+              <p class="document-section__number">
+                Раздел 01
+              </p>
+          
+              <h2 class="document-section__title">
+                Введение
+              </h2>
+          
+              <p class="document-section__lead">
+                Концепция нового сайта Церкви «Ковчег»
+              </p>
+          
+            </header>
+          
+            <figure class="document-section__figure">
+          
+              <img class="document-section__image" src="images/01_oblozhka_proekta.jpg"
+                alt="Концепция новой версии сайта Церкви Ковчег" width="1600" height="900">
+          
+              <figcaption class="document-section__caption">
+              </figcaption>
+          
+            </figure>
+          
+            <div class="document-section__body">
+          
+              <section class="content-block">
+          
+                <h3>
+                  Цель проекта
+                </h3>
+          
+                <p>
+                  Основная цель создания нового сайта — сделать современный,
+                  красивый и удобный интернет-ресурс, который станет цифровым
+                  представительством Церкви «Ковчег».
+                </p>
+          
+                <p>
+                  Сайт должен быть понятным для людей любого возраста,
+                  одинаково хорошо работать на компьютерах, планшетах и
+                  мобильных телефонах, а также помогать посетителям быстро
+                  находить необходимую информацию.
+                </p>
+          
+                <p>
+                  Новый сайт станет не только источником информации,
+                  но и удобным инструментом взаимодействия между церковью
+                  и людьми.
+                </p>
+          
+              </section>
+          
+              <section class="content-block">
+          
+                <h3>
+                  Возможности для посетителей
+                </h3>
+          
+                <p>
+                  Посетители сайта смогут:
+                </p>
+          
+                <ul class="requirements-list">
+                  <li>узнавать последние новости;</li>
+                  <li>смотреть расписание богослужений;</li>
+                  <li>следить за предстоящими событиями;</li>
+                  <li>смотреть прямые трансляции;</li>
+                  <li>просматривать архив проповедей;</li>
+                  <li>отправлять молитвенные просьбы;</li>
+                  <li>делать пожертвования;</li>
+                  <li>легко находить контакты и адрес церкви.</li>
+                </ul>
+          
+              </section>
+          
+              <section class="content-block">
+          
+                <h3>
+                  Основные принципы
+                </h3>
+          
+                <p>
+                  При разработке особое внимание уделяется следующим принципам:
+                </p>
+          
+                <ul class="requirements-list">
+                  <li>современный внешний вид;</li>
+                  <li>простая и понятная навигация;</li>
+                  <li>высокая скорость работы;</li>
+                  <li>удобство использования на любых устройствах;</li>
+                  <li>доступность информации;</li>
+                  <li>единый стиль оформления всех страниц.</li>
+                </ul>
+          
+              </section>
+          
+              <section class="content-block">
+          
+                <h3>
+                  Основные принципы дизайна
+                </h3>
+          
+                <p>
+                  Новый сайт будет выполнен в спокойном современном стиле.
+                  Основной акцент делается на содержании сайта, чтобы ничто
+                  не отвлекало посетителя от получения информации.
+                </p>
+          
+                <ul class="requirements-list">
+                  <li>светлая цветовая гамма;</li>
+                  <li>большие качественные фотографии;</li>
+                  <li>удобочитаемые шрифты;</li>
+                  <li>аккуратные иконки;</li>
+                  <li>плавные анимации;</li>
+                  <li>
+                    достаточное расстояние между элементами
+                    для комфортного чтения;
+                  </li>
+                </ul>
+          
+              </section>
+          
+              <section class="content-block">
+          
+                <h3>
+                  Основные задачи сайта
+                </h3>
+          
+                <ul class="requirements-list">
+                  <li>знакомить новых людей с церковью;</li>
+                  <li>информировать прихожан о жизни церкви;</li>
+                  <li>помогать быстро получать актуальную информацию;</li>
+                  <li>
+                    предоставлять удобный доступ к проповедям
+                    и трансляциям;
+                  </li>
+                  <li>облегчить связь посетителей с церковью;</li>
+                  <li>
+                    представлять церковь в современном цифровом пространстве;
+                  </li>
+                </ul>
+          
+              </section>
+          
+              <section class="content-block">
+          
+                <h3>
+                  Структура документа
+                </h3>
+          
+                <p>
+                  Далее документ подробно описывает каждую страницу сайта.
+                  Для каждой страницы будут представлены:
+                </p>
+          
+                <ul class="requirements-list">
+                  <li>внешний вид;</li>
+                  <li>расположение основных элементов;</li>
+                  <li>описание содержимого;</li>
+                  <li>принцип работы;</li>
+                  <li>
+                    действия, которые сможет выполнить посетитель.
+                  </li>
+                </ul>
+          
+                <p>
+                  В начале каждого раздела размещается эскиз соответствующей
+                  страницы, позволяющий визуально представить её внешний вид.
+                </p>
+          
+              </section>
+          
+            </div>
+          
+            <footer class="document-section__footer">
+          
+              <a class="section-link" href="#table-of-contents">
+                Вернуться к оглавлению
+              </a>
+          
+              <a class="section-link section-link--next" href="#site-structure">
+                Следующий раздел →
+              </a>
+          
+            </footer>
+          
+          </section>  
+    
+          <!-- Общая структура сайта -->
+          <section class="document-section" id="site-structure">
+          
+            <header class="document-section__header">
+          
+              <p class="document-section__number">
+                Раздел 02
+              </p>
+          
+              <h2 class="document-section__title">
+                Общая структура сайта
+              </h2>
+          
+              <p class="document-section__lead">
+                Логичная система разделов и переходов между страницами
+              </p>
+          
+            </header>
+          
+            <figure class="document-section__figure">
+          
+              <img class="document-section__image" src="images/02_struktura_sayta.jpg"
+                alt="Схема общей структуры сайта Церкви Ковчег" width="1600" height="900" loading="lazy">
+          
+              <figcaption class="document-section__caption">
+              </figcaption>
+          
+            </figure>
+          
+            <div class="document-section__body">
+          
+              <section class="content-block">
+          
+                <h3>
+                  Назначение структуры
+                </h3>
+          
+                <p>
+                  Структура сайта разработана таким образом, чтобы любой
+                  посетитель мог быстро найти интересующую его информацию
+                  независимо от того, впервые он посещает сайт или является
+                  постоянным прихожанином.
+                </p>
+          
+                <p>
+                  Все разделы логично связаны между собой, а переход между
+                  страницами осуществляется через единое верхнее меню и
+                  дополнительные ссылки внутри сайта.
+                </p>
+          
+                <p>
+                  Главная страница служит отправной точкой и позволяет перейти
+                  ко всем основным разделам.
+                </p>
+          
+              </section>
+          
+              <section class="content-block">
+          
+                <h3>
+                  Основные разделы сайта
+                </h3>
+          
+                <div class="structure-grid">
+          
+                  <article class="structure-card">
+                    <h4>Главная страница</h4>
+                    <p>
+                      Центральная страница сайта с краткой информацией
+                      обо всех основных направлениях жизни церкви.
+                    </p>
+                  </article>
+          
+                  <article class="structure-card">
+                    <h4>О церкви</h4>
+                    <p>
+                      История церкви, миссия, ценности, руководство
+                      и основная информация о жизни общины.
+                    </p>
+                  </article>
+          
+                  <article class="structure-card">
+                    <h4>Служения</h4>
+                    <p>
+                      Различные направления церковного служения
+                      с отдельными подробными страницами.
+                    </p>
+                  </article>
+          
+                  <article class="structure-card">
+                    <h4>Новости</h4>
+                    <p>
+                      Последние новости, объявления и важные изменения
+                      в жизни Церкви «Ковчег».
+                    </p>
+                  </article>
+          
+                  <article class="structure-card">
+                    <h4>События</h4>
+                    <p>
+                      Информация о предстоящих мероприятиях, датах,
+                      времени, месте проведения и регистрации.
+                    </p>
+                  </article>
+          
+                  <article class="structure-card">
+                    <h4>Проповеди</h4>
+                    <p>
+                      Архив видеозаписей и материалов с возможностью
+                      поиска и просмотра информации о проповедниках.
+                    </p>
+                  </article>
+          
+                  <article class="structure-card">
+                    <h4>Прямые трансляции</h4>
+                    <p>
+                      Просмотр богослужений в прямом эфире и доступ
+                      к архивным записям.
+                    </p>
+                  </article>
+          
+                  <article class="structure-card">
+                    <h4>Расписание</h4>
+                    <p>
+                      Актуальное расписание регулярных, праздничных
+                      и специальных богослужений.
+                    </p>
+                  </article>
+          
+                  <article class="structure-card">
+                    <h4>Пожертвования</h4>
+                    <p>
+                      Понятная информация о способах добровольной
+                      финансовой поддержки служения.
+                    </p>
+                  </article>
+          
+                  <article class="structure-card">
+                    <h4>Молитвенные нужды</h4>
+                    <p>
+                      Форма отправки молитвенной просьбы, в том числе
+                      с возможностью анонимного обращения.
+                    </p>
+                  </article>
+          
+                  <article class="structure-card">
+                    <h4>Контакты</h4>
+                    <p>
+                      Адрес, телефоны, электронная почта, социальные сети,
+                      карта и построение маршрута.
+                    </p>
+                  </article>
+          
+                </div>
+          
+              </section>
+          
+              <section class="content-block">
+          
+                <h3>
+                  Дополнительные страницы
+                </h3>
+          
+                <p>
+                  Структура сайта предусматривает возможность создания
+                  дополнительных информационных страниц без изменения
+                  общей системы навигации.
+                </p>
+          
+                <ul class="requirements-list">
+                  <li>история церкви;</li>
+                  <li>видение;</li>
+                  <li>документы;</li>
+                  <li>реквизиты;</li>
+                  <li>ответы на часто задаваемые вопросы;</li>
+                  <li>другие страницы, которые понадобятся в будущем.</li>
+                </ul>
+          
+              </section>
+          
+              <section class="content-block">
+          
+                <h3>
+                  Дополнительные возможности
+                </h3>
+          
+                <div class="structure-grid">
+          
+                  <article class="structure-card">
+                    <h4>Поиск</h4>
+                    <p>
+                      Позволяет быстро находить информацию сразу
+                      в нескольких разделах сайта.
+                    </p>
+                  </article>
+          
+                  <article class="structure-card">
+                    <h4>Навигационная цепочка</h4>
+                    <p>
+                      Показывает текущее местоположение посетителя
+                      и помогает вернуться к предыдущим разделам.
+                    </p>
+                  </article>
+          
+                  <article class="structure-card">
+                    <h4>Адаптивная версия</h4>
+                    <p>
+                      Все страницы автоматически подстраиваются
+                      под компьютер, планшет или смартфон.
+                    </p>
+                  </article>
+          
+                </div>
+          
+              </section>
+          
+              <section class="content-block">
+          
+                <h3>
+                  Логика переходов
+                </h3>
+          
+                <p>
+                  Пользователь сможет попасть в необходимый раздел
+                  несколькими способами:
+                </p>
+          
+                <ul class="requirements-list">
+                  <li>через главное меню;</li>
+                  <li>с главной страницы;</li>
+                  <li>через ссылки внутри материалов;</li>
+                  <li>через поиск;</li>
+                  <li>
+                    через блоки рекомендаций и похожих материалов.
+                  </li>
+                </ul>
+          
+                <p>
+                  Такой подход делает навигацию интуитивно понятной
+                  независимо от того, с какой страницы посетитель начал
+                  знакомство с сайтом.
+                </p>
+          
+              </section>
+          
+            </div>
+          
+            <footer class="document-section__footer">
+          
+              <a class="section-link" href="#introduction">
+                ← Предыдущий раздел
+              </a>
+          
+              <a class="section-link section-link--next" href="#design-concept">
+                Следующий раздел →
+              </a>
+          
+            </footer>
+          
+          </section>
+    
+          <!-- Общий дизайн -->
+          <section class="document-section" id="design-concept">
+          
+            <header class="document-section__header">
+          
+              <p class="document-section__number">
+                Раздел 03
+              </p>
+          
+              <h2 class="document-section__title">
+                Общий дизайн сайта
+              </h2>
+          
+              <p class="document-section__lead">
+                Концепция современного, лёгкого и удобного интерфейса
+              </p>
+          
+            </header>
+          
+            <figure class="document-section__figure">
+          
+              <img class="document-section__image" src="images/03_kontseptsiya_sayta.jpg" alt="Концепция дизайна сайта"
+                width="1600" height="900" loading="lazy">
+          
+              <figcaption class="document-section__caption">
+              </figcaption>
+          
+            </figure>
+          
+            <div class="document-section__body">
+          
+              <section class="content-block">
+          
+                <h3>Основная идея дизайна</h3>
+          
+                <p>
+                  Новый сайт должен производить ощущение современного,
+                  спокойного и открытого пространства. Интерфейс не должен
+                  отвлекать пользователя от содержимого. Главный акцент —
+                  фотографии, видеоматериалы и текстовая информация.
+                </p>
+          
+              </section>
+          
+              <section class="content-block">
+          
+                <h3>Основные принципы оформления</h3>
+          
+                <div class="feature-grid">
+          
+                  <article class="feature-card">
+                    <h4>Минимализм</h4>
+                    <p>Только необходимые элементы без перегруженности интерфейса.</p>
+                  </article>
+          
+                  <article class="feature-card">
+                    <h4>Воздух</h4>
+                    <p>Большие интервалы между блоками для комфортного чтения.</p>
+                  </article>
+          
+                  <article class="feature-card">
+                    <h4>Фотографии</h4>
+                    <p>Крупные изображения высокого качества являются частью дизайна.</p>
+                  </article>
+          
+                  <article class="feature-card">
+                    <h4>Единый стиль</h4>
+                    <p>Все страницы оформлены одинаково и легко узнаются.</p>
+                  </article>
+          
+                  <article class="feature-card">
+                    <h4>Адаптивность</h4>
+                    <p>Любая страница одинаково удобна на телефоне и компьютере.</p>
+                  </article>
+          
+                  <article class="feature-card">
+                    <h4>Простота</h4>
+                    <p>Любое действие выполняется максимально быстро и понятно.</p>
+                  </article>
+          
+                </div>
+          
+              </section>
+          
+              <section class="content-block">
+          
+                <h3>Цветовая палитра</h3>
+          
+                <div class="palette">
+          
+                  <div class="palette__item">
+                    <span class="palette__color palette__color--blue"></span>
+                    <div>
+                      <strong>Тёмно-синий</strong>
+                      <p>Основные заголовки и элементы навигации.</p>
+                    </div>
+                  </div>
+          
+                  <div class="palette__item">
+                    <span class="palette__color palette__color--light"></span>
+                    <div>
+                      <strong>Белый</strong>
+                      <p>Фон большинства блоков и карточек.</p>
+                    </div>
+                  </div>
+          
+                  <div class="palette__item">
+                    <span class="palette__color palette__color--gray"></span>
+                    <div>
+                      <strong>Светло-серый</strong>
+                      <p>Фон страницы и вспомогательных элементов.</p>
+                    </div>
+                  </div>
+          
+                  <div class="palette__item">
+                    <span class="palette__color palette__color--accent"></span>
+                    <div>
+                      <strong>Акцентный синий</strong>
+                      <p>Кнопки, ссылки и активные элементы интерфейса.</p>
+                    </div>
+                  </div>
+          
+                </div>
+          
+              </section>
+          
+              <section class="content-block">
+          
+                <h3>Типографика</h3>
+          
+                <ul class="requirements-list">
+                  <li>крупные заголовки;</li>
+                  <li>контрастный основной текст;</li>
+                  <li>комфортный межстрочный интервал;</li>
+                  <li>единая система размеров текста;</li>
+                  <li>хорошая читаемость на любых устройствах.</li>
+                </ul>
+          
+              </section>
+          
+              <section class="content-block">
+          
+                <h3>Ожидаемый результат</h3>
+          
+                <p>
+                  В результате должен получиться современный корпоративный сайт,
+                  который выглядит дорого, но при этом остаётся максимально
+                  простым и удобным для посетителей любого возраста.
+                </p>
+          
+              </section>
+          
+            </div>
+          
+            <footer class="document-section__footer">
+          
+              <a class="section-link" href="#site-structure">
+                ← Предыдущий раздел
+              </a>
+          
+              <a class="section-link section-link--next" href="#home-page">
+                Следующий раздел →
+              </a>
+          
+            </footer>
+          
+          </section>
+    
+          <!-- Главная -->
+          <section class="document-section" id="home-page">
+          
+            <header class="document-section__header">
+          
+              <p class="document-section__number">
+                Раздел 04
+              </p>
+          
+              <h2 class="document-section__title">
+                Главная страница
+              </h2>
+          
+              <p class="document-section__lead">
+                Главная страница является центральной точкой входа на сайт.
+              </p>
+          
+            </header>
+          
+            <div class="page-preview">
+          
+              <article class="page-preview__card">
+          
+                <h3 class="page-preview__title">
+                  Версия для компьютера
+                </h3>
+          
+                <img src="images/pk_verse/04_glavnaya_pk.jpg" alt="Главная страница сайта — версия для компьютера"
+                  class="page-preview__image" loading="lazy" width="1600" height="900">
+          
+              </article>
+          
+              <article class="page-preview__card">
+          
+                <h3 class="page-preview__title">
+                  Мобильная версия
+                </h3>
+          
+                <img src="images/mob_verse/04_glavnaya_mob.jpg" alt="Главная страница сайта — мобильная версия"
+                  class="page-preview__image" loading="lazy" width="900" height="1800">
+          
+              </article>
+          
+            </div>
+          
+            <div class="document-section__body">
+          
+              <section class="content-block">
+          
+                <h3>
+                  Назначение страницы
+                </h3>
+          
+                <p>
+                  Главная страница знакомит посетителя с церковью и сразу
+                  предоставляет быстрый доступ ко всем основным разделам сайта.
+                </p>
+          
+              </section>
+          
+              <section class="content-block">
+          
+                <h3>
+                  Основные блоки
+                </h3>
+          
+                <ul class="requirements-list">
+          
+                  <li>Первый экран с большим изображением.</li>
+          
+                  <li>Краткая информация о церкви.</li>
+          
+                  <li>Ближайшие события.</li>
+          
+                  <li>Последние новости.</li>
+          
+                  <li>Последняя проповедь.</li>
+          
+                  <li>Ближайшая трансляция.</li>
+          
+                  <li>Призыв отправить молитвенную нужду.</li>
+          
+                  <li>Блок пожертвований.</li>
+          
+                  <li>Контакты.</li>
+          
+                </ul>
+          
+              </section>
+          
+              <section class="content-block">
+          
+                <h3>
+                  Ожидаемый результат
+                </h3>
+          
+                <p>
+                  Посетитель должен за несколько секунд понять,
+                  чем живёт церковь, и легко перейти в любой интересующий раздел.
+                </p>
+          
+              </section>
+          
+            </div>
+          
+            <footer class="document-section__footer">
+          
+              <a class="section-link" href="#design-concept">
+                ← Предыдущий раздел
+              </a>
+          
+              <a class="section-link section-link--next" href="#site-header-section">
+                Следующий раздел →
+              </a>
+          
+            </footer>
+          
+          </section>
+    
+          <!-- Шапка -->
+          <section class="document-section" id="site-header-section">
+          
+            <header class="document-section__header">
+          
+              <p class="document-section__number">
+                Раздел 05
+              </p>
+          
+              <h2 class="document-section__title">
+                Шапка сайта и главное меню
+              </h2>
+          
+              <p class="document-section__lead">
+                Постоянная область навигации, через которую посетитель получает
+                доступ к основным разделам сайта.
+              </p>
+          
+            </header>
+          
+            <div class="page-preview">
+          
+              <article class="page-preview__card">
+          
+                <h3 class="page-preview__title">
+                  Версия для компьютера
+                </h3>
+          
+                <img src="images/pk_verse/20_shapka_sayta_pk.jpg" alt="Шапка сайта и главное меню — версия для компьютера"
+                  class="page-preview__image" loading="lazy" width="1600" height="900">
+          
+              </article>
+          
+              <article class="page-preview__card">
+          
+                <h3 class="page-preview__title">
+                  Открытое мобильное меню
+                </h3>
+          
+                <img src="images/mob_verse/20_okrytoe_menyu_mob.jpg" alt="Открытое главное меню сайта — мобильная версия"
+                  class="page-preview__image" loading="lazy" width="900" height="1800">
+          
+              </article>
+          
+            </div>
+          
+            <div class="document-section__body">
+          
+              <section class="content-block">
+          
+                <h3>
+                  Назначение шапки
+                </h3>
+          
+                <p>
+                  Шапка сайта должна помогать посетителю быстро определить,
+                  на каком сайте он находится, и перейти к нужному разделу.
+                </p>
+          
+                <p>
+                  Она отображается на всех основных страницах сайта и сохраняет
+                  единый внешний вид независимо от типа устройства.
+                </p>
+          
+              </section>
+          
+              <section class="content-block">
+          
+                <h3>
+                  Состав шапки
+                </h3>
+          
+                <ul class="requirements-list">
+                  <li>логотип и название Церкви «Ковчег»;</li>
+                  <li>главное меню сайта;</li>
+                  <li>ссылка на прямую трансляцию;</li>
+                  <li>кнопка поиска;</li>
+                  <li>кнопка открытия мобильного меню;</li>
+                  <li>активное состояние текущего раздела;</li>
+                  <li>быстрый доступ к важным действиям.</li>
+                </ul>
+          
+              </section>
+          
+              <section class="content-block">
+          
+                <h3>
+                  Главное меню
+                </h3>
+          
+                <p>
+                  В главное меню входят наиболее важные разделы сайта:
+                </p>
+          
+                <div class="structure-grid">
+          
+                  <article class="structure-card">
+                    <h4>О церкви</h4>
+                    <p>
+                      Информация об истории, миссии, ценностях и жизни общины.
+                    </p>
+                  </article>
+          
+                  <article class="structure-card">
+                    <h4>Служения</h4>
+                    <p>
+                      Переход к основным направлениям церковного служения.
+                    </p>
+                  </article>
+          
+                  <article class="structure-card">
+                    <h4>Новости</h4>
+                    <p>
+                      Актуальные объявления и материалы о жизни церкви.
+                    </p>
+                  </article>
+          
+                  <article class="structure-card">
+                    <h4>События</h4>
+                    <p>
+                      Предстоящие мероприятия, встречи и конференции.
+                    </p>
+                  </article>
+          
+                  <article class="structure-card">
+                    <h4>Проповеди</h4>
+                    <p>
+                      Каталог видеозаписей и материалов проповедей.
+                    </p>
+                  </article>
+          
+                  <article class="structure-card">
+                    <h4>Контакты</h4>
+                    <p>
+                      Адрес, телефоны, карта и способы связи с церковью.
+                    </p>
+                  </article>
+          
+                </div>
+          
+              </section>
+          
+              <section class="content-block">
+          
+                <h3>
+                  Поведение на компьютере
+                </h3>
+          
+                <ul class="requirements-list">
+                  <li>
+                    основные пункты меню располагаются в одну строку;
+                  </li>
+                  <li>
+                    шапка может закрепляться в верхней части экрана;
+                  </li>
+                  <li>
+                    текущий раздел визуально выделяется;
+                  </li>
+                  <li>
+                    при наведении ссылки получают понятное активное состояние;
+                  </li>
+                  <li>
+                    длинные группы ссылок могут открываться в выпадающем меню.
+                  </li>
+                </ul>
+          
+              </section>
+          
+              <section class="content-block">
+          
+                <h3>
+                  Поведение на мобильных устройствах
+                </h3>
+          
+                <p>
+                  На небольших экранах обычное горизонтальное меню заменяется
+                  компактной кнопкой. После нажатия открывается отдельная
+                  навигационная панель.
+                </p>
+          
+                <ul class="requirements-list">
+                  <li>меню открывается поверх основного содержимого;</li>
+                  <li>все ссылки имеют крупную область нажатия;</li>
+                  <li>доступна заметная кнопка закрытия;</li>
+                  <li>фон страницы блокируется от случайной прокрутки;</li>
+                  <li>меню закрывается после выбора раздела;</li>
+                  <li>поддерживается управление с клавиатуры.</li>
+                </ul>
+          
+              </section>
+          
+              <section class="content-block">
+          
+                <h3>
+                  Ожидаемый результат
+                </h3>
+          
+                <p>
+                  Посетитель должен быстро понимать структуру сайта и переходить
+                  к любому основному разделу без лишних действий. Навигация должна
+                  оставаться одинаково понятной на компьютере и смартфоне.
+                </p>
+          
+              </section>
+          
+            </div>
+          
+            <footer class="document-section__footer">
+          
+              <a class="section-link" href="#home-page">
+                ← Предыдущий раздел
+              </a>
+          
+              <a class="section-link section-link--next" href="#about-church">
+                Следующий раздел →
+              </a>
+          
+            </footer>
+          
+          </section>
+    
+          <!-- О Церкви -->
+          <section class="document-section" id="about-church">
+          
+            <header class="document-section__header">
+          
+              <p class="document-section__number">
+                Раздел 06
+              </p>
+          
+              <h2 class="document-section__title">
+                Раздел «О церкви»
+              </h2>
+          
+              <p class="document-section__lead">
+                Основная информационная страница, знакомящая посетителя
+                с Церковью «Ковчег».
+              </p>
+          
+            </header>
+          
+            <div class="page-preview">
+          
+              <article class="page-preview__card">
+          
+                <h3 class="page-preview__title">
+                  Версия для компьютера
+                </h3>
+          
+                <img src="images/pk_verse/05_o_tserkvi_pk.jpg" alt="Страница О церкви — версия для компьютера"
+                  class="page-preview__image" loading="lazy" width="1600" height="900">
+          
+              </article>
+          
+              <article class="page-preview__card">
+          
+                <h3 class="page-preview__title">
+                  Мобильная версия
+                </h3>
+          
+                <img src="images/mob_verse/05_o_tserkvi_mob.jpg" alt="Страница О церкви — мобильная версия"
+                  class="page-preview__image" loading="lazy" width="900" height="1800">
+          
+              </article>
+          
+            </div>
+          
+            <div class="document-section__body">
+          
+              <section class="content-block">
+          
+                <h3>
+                  Назначение страницы
+                </h3>
+          
+                <p>
+                  Страница «О церкви» предназначена для первого знакомства
+                  посетителя с Церковью «Ковчег».
+                </p>
+          
+                <p>
+                  Она должна простым и понятным языком рассказывать,
+                  кто мы, во что верим, чем живём и какое служение совершаем.
+                </p>
+          
+              </section>
+          
+              <section class="content-block">
+          
+                <h3>
+                  Основные блоки страницы
+                </h3>
+          
+                <div class="structure-grid">
+          
+                  <article class="structure-card">
+                    <h4>Краткое представление</h4>
+                    <p>
+                      Название церкви, основная фотография и короткое
+                      приветственное сообщение.
+                    </p>
+                  </article>
+          
+                  <article class="structure-card">
+                    <h4>История церкви</h4>
+                    <p>
+                      Краткий рассказ об основании, развитии и основных
+                      этапах жизни общины.
+                    </p>
+                  </article>
+          
+                  <article class="structure-card">
+                    <h4>Миссия и видение</h4>
+                    <p>
+                      Объяснение целей церкви, её направления и служения людям.
+                    </p>
+                  </article>
+          
+                  <article class="structure-card">
+                    <h4>Ценности</h4>
+                    <p>
+                      Основные духовные и организационные принципы,
+                      которыми руководствуется церковь.
+                    </p>
+                  </article>
+          
+                  <article class="structure-card">
+                    <h4>Руководство</h4>
+                    <p>
+                      Информация о пасторах, служителях и ответственных лицах.
+                    </p>
+                  </article>
+          
+                  <article class="structure-card">
+                    <h4>Полезные ссылки</h4>
+                    <p>
+                      Быстрый переход к служениям, расписанию,
+                      контактам и истории церкви.
+                    </p>
+                  </article>
+          
+                </div>
+          
+              </section>
+          
+              <section class="content-block">
+          
+                <h3>
+                  Требования к содержанию
+                </h3>
+          
+                <ul class="requirements-list">
+                  <li>текст должен быть понятным для новых посетителей;</li>
+                  <li>информация должна быть актуальной;</li>
+                  <li>длинные тексты необходимо разделять подзаголовками;</li>
+                  <li>фотографии должны передавать атмосферу жизни церкви;</li>
+                  <li>важные мысли должны визуально выделяться;</li>
+                  <li>контент должен удобно читаться на смартфоне.</li>
+                </ul>
+          
+              </section>
+          
+              <section class="content-block">
+          
+                <h3>
+                  Поведение на мобильных устройствах
+                </h3>
+          
+                <p>
+                  На мобильной версии все блоки располагаются последовательно
+                  друг под другом. Фотографии занимают доступную ширину экрана,
+                  а текст сохраняет удобные интервалы и размер шрифта.
+                </p>
+          
+                <ul class="requirements-list">
+                  <li>отсутствует горизонтальная прокрутка;</li>
+                  <li>заголовки не выходят за пределы экрана;</li>
+                  <li>кнопки имеют удобную область нажатия;</li>
+                  <li>изображения не теряют важные части композиции;</li>
+                  <li>разделы легко просматривать одной рукой.</li>
+                </ul>
+          
+              </section>
+          
+              <section class="content-block">
+          
+                <h3>
+                  Ожидаемый результат
+                </h3>
+          
+                <p>
+                  После просмотра страницы посетитель должен получить
+                  ясное представление о Церкви «Ковчег», её истории,
+                  ценностях и основных направлениях деятельности.
+                </p>
+          
+              </section>
+          
+            </div>
+          
+            <footer class="document-section__footer">
+          
+              <a class="section-link" href="#site-header-section">
+                ← Предыдущий раздел
+              </a>
+          
+              <a class="section-link section-link--next" href="#ministries">
+                Следующий раздел →
+              </a>
+          
+            </footer>
+          
+          </section>
+    
+          <!-- Служения -->
+          <section class="document-section" id="ministries">
+          
+            <header class="document-section__header">
+          
+              <p class="document-section__number">
+                Раздел 07
+              </p>
+          
+              <h2 class="document-section__title">
+                Раздел «Служения»
+              </h2>
+          
+              <p class="document-section__lead">
+                Каталог всех направлений служения Церкви «Ковчег»
+                с возможностью перейти на подробное описание каждого.
+              </p>
+          
+            </header>
+          
+            <div class="page-preview">
+          
+              <article class="page-preview__card">
+          
+                <h3 class="page-preview__title">
+                  Версия для компьютера
+                </h3>
+          
+                <img src="images/pk_verse/14_sluzheniya_pk.jpg" alt="Страница Служения — версия для компьютера"
+                  class="page-preview__image" loading="lazy" width="1600" height="900">
+          
+              </article>
+          
+              <article class="page-preview__card">
+          
+                <h3 class="page-preview__title">
+                  Мобильная версия
+                </h3>
+          
+                <img src="images/mob_verse/14_sluzheniya_mob.jpg" alt="Страница Служения — мобильная версия"
+                  class="page-preview__image" loading="lazy" width="900" height="1800">
+          
+              </article>
+          
+            </div>
+          
+            <div class="document-section__body">
+          
+              <section class="content-block">
+          
+                <h3>
+                  Назначение страницы
+                </h3>
+          
+                <p>
+                  Страница знакомит посетителей со всеми направлениями
+                  церковного служения и помогает быстро найти интересующую
+                  информацию.
+                </p>
+          
+                <p>
+                  Каждое служение представлено отдельной карточкой с кратким
+                  описанием и ссылкой на собственную страницу.
+                </p>
+          
+              </section>
+          
+              <section class="content-block">
+          
+                <h3>
+                  Структура страницы
+                </h3>
+          
+                <div class="structure-grid">
+          
+                  <article class="structure-card">
+                    <h4>Карточки служений</h4>
+                    <p>
+                      Крупные карточки с изображением, названием и
+                      кратким описанием каждого направления.
+                    </p>
+                  </article>
+          
+                  <article class="structure-card">
+                    <h4>Подробная страница</h4>
+                    <p>
+                      После выбора открывается отдельная страница
+                      конкретного служения.
+                    </p>
+                  </article>
+          
+                  <article class="structure-card">
+                    <h4>Фотогалерея</h4>
+                    <p>
+                      Каждое служение может содержать фотографии,
+                      демонстрирующие его деятельность.
+                    </p>
+                  </article>
+          
+                  <article class="structure-card">
+                    <h4>Описание</h4>
+                    <p>
+                      Рассказывает о целях, задачах и особенностях
+                      выбранного служения.
+                    </p>
+                  </article>
+          
+                  <article class="structure-card">
+                    <h4>Контактная информация</h4>
+                    <p>
+                      При необходимости можно указать ответственного
+                      служителя или способы связи.
+                    </p>
+                  </article>
+          
+                  <article class="structure-card">
+                    <h4>Дополнительные материалы</h4>
+                    <p>
+                      Возможность размещения ссылок, документов
+                      и другой полезной информации.
+                    </p>
+                  </article>
+          
+                </div>
+          
+              </section>
+          
+              <section class="content-block">
+          
+                <h3>
+                  Требования к оформлению
+                </h3>
+          
+                <ul class="requirements-list">
+                  <li>карточки должны иметь единый стиль;</li>
+                  <li>фотографии одинаковых пропорций;</li>
+                  <li>понятные заголовки;</li>
+                  <li>небольшие описания без перегрузки текстом;</li>
+                  <li>удобные кнопки перехода;</li>
+                  <li>адаптация под любые размеры экранов.</li>
+                </ul>
+          
+              </section>
+          
+              <section class="content-block">
+          
+                <h3>
+                  Мобильная версия
+                </h3>
+          
+                <p>
+                  На смартфонах карточки располагаются одной колонкой,
+                  сохраняя крупные изображения и комфортное расстояние
+                  между элементами.
+                </p>
+          
+                <ul class="requirements-list">
+                  <li>карточки легко нажимаются пальцем;</li>
+                  <li>текст остаётся хорошо читаемым;</li>
+                  <li>фотографии автоматически масштабируются;</li>
+                  <li>страница быстро прокручивается;</li>
+                  <li>навигация остаётся простой и понятной.</li>
+                </ul>
+          
+              </section>
+          
+              <section class="content-block">
+          
+                <h3>
+                  Ожидаемый результат
+                </h3>
+          
+                <p>
+                  Пользователь сможет быстро ознакомиться со всеми
+                  направлениями служения и перейти к подробному описанию
+                  каждого из них.
+                </p>
+          
+              </section>
+          
+            </div>
+          
+            <footer class="document-section__footer">
+          
+              <a class="section-link" href="#about-church">
+                ← Предыдущий раздел
+              </a>
+          
+              <a class="section-link section-link--next" href="#news">
+                Следующий раздел →
+              </a>
+          
+            </footer>
+          
+          </section>
+    
+          <!-- Новости -->
+          <section class="document-section" id="news">
+          
+            <header class="document-section__header">
+          
+              <p class="document-section__number">
+                Раздел 08
+              </p>
+          
+              <h2 class="document-section__title">
+                Раздел «Новости»
+              </h2>
+          
+              <p class="document-section__lead">
+                Страница публикации новостей, объявлений и важных событий
+                из жизни Церкви «Ковчег».
+              </p>
+          
+            </header>
+          
+            <div class="page-preview">
+          
+              <article class="page-preview__card">
+          
+                <h3 class="page-preview__title">
+                  Версия для компьютера
+                </h3>
+          
+                <img src="images/pk_verse/06_novosti_pk.jpg" alt="Страница Новости — версия для компьютера"
+                  class="page-preview__image" loading="lazy" width="1600" height="900">
+          
+              </article>
+          
+              <article class="page-preview__card">
+          
+                <h3 class="page-preview__title">
+                  Мобильная версия
+                </h3>
+          
+                <img src="images/mob_verse/06_novosti_mob.jpg" alt="Страница Новости — мобильная версия"
+                  class="page-preview__image" loading="lazy" width="900" height="1800">
+          
+              </article>
+          
+            </div>
+          
+            <div class="document-section__body">
+          
+              <section class="content-block">
+          
+                <h3>
+                  Назначение страницы
+                </h3>
+          
+                <p>
+                  Раздел «Новости» предназначен для публикации всей актуальной
+                  информации о жизни церкви. Именно здесь посетители смогут
+                  узнать о новых событиях, объявлениях и изменениях.
+                </p>
+          
+              </section>
+          
+              <section class="content-block">
+          
+                <h3>
+                  Основные элементы страницы
+                </h3>
+          
+                <div class="structure-grid">
+          
+                  <article class="structure-card">
+                    <h4>Список новостей</h4>
+                    <p>
+                      Карточки публикаций с изображением, заголовком,
+                      кратким описанием и датой публикации.
+                    </p>
+                  </article>
+          
+                  <article class="structure-card">
+                    <h4>Полная статья</h4>
+                    <p>
+                      После открытия новости пользователь получает
+                      полный текст публикации с фотографиями.
+                    </p>
+                  </article>
+          
+                  <article class="structure-card">
+                    <h4>Фотографии</h4>
+                    <p>
+                      Каждая новость может содержать одно или несколько
+                      изображений высокого качества.
+                    </p>
+                  </article>
+          
+                  <article class="structure-card">
+                    <h4>Дата публикации</h4>
+                    <p>
+                      На каждой карточке отображается дата размещения
+                      материала.
+                    </p>
+                  </article>
+          
+                  <article class="structure-card">
+                    <h4>Поделиться</h4>
+                    <p>
+                      Возможность отправить ссылку на публикацию
+                      через социальные сети и мессенджеры.
+                    </p>
+                  </article>
+          
+                  <article class="structure-card">
+                    <h4>Похожие новости</h4>
+                    <p>
+                      В конце статьи отображаются другие материалы,
+                      которые могут заинтересовать посетителя.
+                    </p>
+                  </article>
+          
+                </div>
+          
+              </section>
+          
+              <section class="content-block">
+          
+                <h3>
+                  Требования к публикациям
+                </h3>
+          
+                <ul class="requirements-list">
+                  <li>крупное изображение для каждой новости;</li>
+                  <li>короткое описание в списке;</li>
+                  <li>удобное чтение полного материала;</li>
+                  <li>адаптация фотографий под любые экраны;</li>
+                  <li>понятные кнопки перехода;</li>
+                  <li>единый стиль оформления всех публикаций.</li>
+                </ul>
+          
+              </section>
+          
+              <section class="content-block">
+          
+                <h3>
+                  Мобильная версия
+                </h3>
+          
+                <p>
+                  На мобильных устройствах карточки новостей располагаются
+                  вертикально. Пользователь может быстро просматривать
+                  публикации и открывать интересующие материалы.
+                </p>
+          
+                <ul class="requirements-list">
+                  <li>удобная прокрутка списка;</li>
+                  <li>крупные изображения;</li>
+                  <li>комфортный размер текста;</li>
+                  <li>простая навигация между публикациями;</li>
+                  <li>быстрая загрузка страниц.</li>
+                </ul>
+          
+              </section>
+          
+              <section class="content-block">
+          
+                <h3>
+                  Ожидаемый результат
+                </h3>
+          
+                <p>
+                  Посетители всегда смогут быстро ознакомиться
+                  с последними новостями и событиями,
+                  происходящими в жизни церкви.
+                </p>
+          
+              </section>
+          
+            </div>
+          
+            <footer class="document-section__footer">
+          
+              <a class="section-link" href="#ministries">
+                ← Предыдущий раздел
+              </a>
+          
+              <a class="section-link section-link--next" href="#events">
+                Следующий раздел →
+              </a>
+          
+            </footer>
+          
+          </section>
+    
+          <!-- События -->
+          <section class="document-section" id="events">
+          
+            <header class="document-section__header">
+          
+              <p class="document-section__number">
+                Раздел 09
+              </p>
+          
+              <h2 class="document-section__title">
+                Раздел «События»
+              </h2>
+          
+              <p class="document-section__lead">
+                Страница анонсов мероприятий, конференций, встреч и регистрации
+                на события Церкви «Ковчег».
+              </p>
+          
+            </header>
+          
+            <div class="page-preview">
+          
+              <article class="page-preview__card">
+          
+                <h3 class="page-preview__title">
+                  Версия для компьютера
+                </h3>
+          
+                <img src="images/pk_verse/08_sobytiya_pk.jpg" alt="Страница События — версия для компьютера"
+                  class="page-preview__image" loading="lazy" width="1600" height="900">
+          
+              </article>
+          
+              <article class="page-preview__card">
+          
+                <h3 class="page-preview__title">
+                  Мобильная версия
+                </h3>
+          
+                <img src="images/mob_verse/08_sobytiya_mob.jpg" alt="Страница События — мобильная версия"
+                  class="page-preview__image" loading="lazy" width="900" height="1800">
+          
+              </article>
+          
+            </div>
+          
+            <div class="document-section__body">
+          
+              <section class="content-block">
+          
+                <h3>
+                  Назначение страницы
+                </h3>
+          
+                <p>
+                  Раздел «События» предназначен для публикации информации
+                  о предстоящих мероприятиях, конференциях, праздничных
+                  богослужениях, встречах и других событиях церковной жизни.
+                </p>
+          
+                <p>
+                  Пользователь должен быстро узнать дату проведения,
+                  место, описание мероприятия и при необходимости
+                  зарегистрироваться на участие.
+                </p>
+          
+              </section>
+          
+              <section class="content-block">
+          
+                <h3>
+                  Основные элементы страницы
+                </h3>
+          
+                <div class="structure-grid">
+          
+                  <article class="structure-card">
+                    <h4>Карточки событий</h4>
+                    <p>
+                      Список ближайших мероприятий с изображением,
+                      названием, датой и кратким описанием.
+                    </p>
+                  </article>
+          
+                  <article class="structure-card">
+                    <h4>Страница события</h4>
+                    <p>
+                      Подробное описание мероприятия с полной информацией,
+                      фотографиями и дополнительными материалами.
+                    </p>
+                  </article>
+          
+                  <article class="structure-card">
+                    <h4>Дата и время</h4>
+                    <p>
+                      Отображаются в заметном месте и легко воспринимаются
+                      на любом устройстве.
+                    </p>
+                  </article>
+          
+                  <article class="structure-card">
+                    <h4>Место проведения</h4>
+                    <p>
+                      Адрес мероприятия, карта и дополнительная информация
+                      для посетителей.
+                    </p>
+                  </article>
+          
+                  <article class="structure-card">
+                    <h4>Регистрация</h4>
+                    <p>
+                      Если мероприятие требует предварительной записи,
+                      отображается кнопка регистрации с удобной формой.
+                    </p>
+                  </article>
+          
+                  <article class="structure-card">
+                    <h4>Похожие события</h4>
+                    <p>
+                      После описания события предлагаются другие
+                      актуальные мероприятия.
+                    </p>
+                  </article>
+          
+                </div>
+          
+              </section>
+          
+              <section class="content-block">
+          
+                <h3>
+                  Регистрация на мероприятие
+                </h3>
+          
+                <p>
+                  Для событий с ограниченным количеством мест пользователь
+                  может пройти регистрацию непосредственно на сайте.
+                </p>
+          
+                <ul class="requirements-list">
+                  <li>имя участника;</li>
+                  <li>обязательный номер телефона;</li>
+                  <li>при необходимости адрес электронной почты;</li>
+                  <li>понятная кнопка отправки формы;</li>
+                  <li>сообщение об успешной регистрации.</li>
+                </ul>
+          
+              </section>
+          
+              <section class="content-block">
+          
+                <h3>
+                  Мобильная версия
+                </h3>
+          
+                <p>
+                  На смартфонах карточки событий располагаются вертикально,
+                  а форма регистрации полностью адаптируется под ширину экрана.
+                </p>
+          
+                <ul class="requirements-list">
+                  <li>крупные кнопки регистрации;</li>
+                  <li>удобные поля ввода;</li>
+                  <li>понятное отображение даты и времени;</li>
+                  <li>быстрая прокрутка списка событий;</li>
+                  <li>простое заполнение формы одной рукой.</li>
+                </ul>
+          
+              </section>
+          
+              <section class="content-block">
+          
+                <h3>
+                  Ожидаемый результат
+                </h3>
+          
+                <p>
+                  Посетитель быстро получает всю необходимую информацию
+                  о мероприятии и при необходимости может зарегистрироваться
+                  за несколько минут без лишних действий.
+                </p>
+          
+              </section>
+          
+            </div>
+          
+            <footer class="document-section__footer">
+          
+              <a class="section-link" href="#news">
+                ← Предыдущий раздел
+              </a>
+          
+              <a class="section-link section-link--next" href="#sermons">
+                Следующий раздел →
+              </a>
+          
+            </footer>
+          
+          </section>
+    
+          <!-- Проповеди -->
+          <section class="document-section" id="sermons">
+          
+            <header class="document-section__header">
+          
+              <p class="document-section__number">
+                Раздел 10
+              </p>
+          
+              <h2 class="document-section__title">
+                Раздел «Проповеди»
+              </h2>
+          
+              <p class="document-section__lead">
+                Каталог проповедей с возможностью просмотра отдельной записи,
+                поиска материалов и перехода к информации о проповеднике.
+              </p>
+          
+            </header>
+          
+            <section class="content-block">
+          
+              <h3>
+                Каталог проповедей
+              </h3>
+          
+              <div class="page-preview">
+          
+                <article class="page-preview__card">
+          
+                  <h4 class="page-preview__title">
+                    Версия для компьютера
+                  </h4>
+          
+                  <img src="images/pk_verse/11_propovedi_pk.jpg" alt="Каталог проповедей — версия для компьютера"
+                    class="page-preview__image" loading="lazy" width="1600" height="900">
+          
+                </article>
+          
+                <article class="page-preview__card">
+          
+                  <h4 class="page-preview__title">
+                    Мобильная версия
+                  </h4>
+          
+                  <img src="images/mob_verse/11_propovedi_mob.jpg" alt="Каталог проповедей — мобильная версия"
+                    class="page-preview__image" loading="lazy" width="900" height="1800">
+          
+                </article>
+          
+              </div>
+          
+            </section>
+          
+            <section class="content-block">
+          
+              <h3>
+                Страница отдельной проповеди
+              </h3>
+          
+              <div class="page-preview">
+          
+                <article class="page-preview__card">
+          
+                  <h4 class="page-preview__title">
+                    Версия для компьютера
+                  </h4>
+          
+                  <img src="images/pk_verse/11_1_propoved_pk.jpg" alt="Страница отдельной проповеди — версия для компьютера"
+                    class="page-preview__image" loading="lazy" width="1600" height="900">
+          
+                </article>
+          
+                <article class="page-preview__card">
+          
+                  <h4 class="page-preview__title">
+                    Мобильная версия
+                  </h4>
+          
+                  <img src="images/mob_verse/11_1_propoved_mob.jpg" alt="Страница отдельной проповеди — мобильная версия"
+                    class="page-preview__image" loading="lazy" width="900" height="1800">
+          
+                </article>
+          
+              </div>
+          
+            </section>
+          
+            <div class="document-section__body">
+          
+              <section class="content-block">
+          
+                <h3>
+                  Назначение раздела
+                </h3>
+          
+                <p>
+                  Раздел предназначен для публикации и удобного просмотра
+                  видеозаписей проповедей Церкви «Ковчег».
+                </p>
+          
+                <p>
+                  Пользователь сможет найти нужный материал, открыть страницу
+                  проповеди, посмотреть видеозапись и перейти к информации
+                  о проповеднике.
+                </p>
+          
+              </section>
+          
+              <section class="content-block">
+          
+                <h3>
+                  Каталог проповедей
+                </h3>
+          
+                <div class="structure-grid">
+          
+                  <article class="structure-card">
+                    <h4>Карточка проповеди</h4>
+                    <p>
+                      Обложка видеозаписи, название, дата, тема
+                      и имя проповедника.
+                    </p>
+                  </article>
+          
+                  <article class="structure-card">
+                    <h4>Поиск</h4>
+                    <p>
+                      Возможность найти проповедь по названию,
+                      ключевым словам или имени проповедника.
+                    </p>
+                  </article>
+          
+                  <article class="structure-card">
+                    <h4>Фильтрация</h4>
+                    <p>
+                      Отбор материалов по дате, теме, серии
+                      или конкретному проповеднику.
+                    </p>
+                  </article>
+          
+                  <article class="structure-card">
+                    <h4>Сортировка</h4>
+                    <p>
+                      Новые записи отображаются первыми,
+                      при необходимости порядок можно изменить.
+                    </p>
+                  </article>
+          
+                  <article class="structure-card">
+                    <h4>Постраничная загрузка</h4>
+                    <p>
+                      Дополнительные материалы загружаются постепенно,
+                      чтобы каталог работал быстро.
+                    </p>
+                  </article>
+          
+                  <article class="structure-card">
+                    <h4>Адаптивные карточки</h4>
+                    <p>
+                      Количество карточек в строке зависит
+                      от ширины экрана пользователя.
+                    </p>
+                  </article>
+          
+                </div>
+          
+              </section>
+          
+              <section class="content-block">
+          
+                <h3>
+                  Страница отдельной проповеди
+                </h3>
+          
+                <ul class="requirements-list">
+                  <li>встроенный видеоплеер;</li>
+                  <li>название проповеди;</li>
+                  <li>дата проведения;</li>
+                  <li>имя и фотография проповедника;</li>
+                  <li>краткое или полное описание;</li>
+                  <li>тематические категории и метки;</li>
+                  <li>кнопка перехода к странице проповедника;</li>
+                  <li>блок похожих проповедей;</li>
+                  <li>возможность поделиться ссылкой.</li>
+                </ul>
+          
+              </section>
+          
+              <section class="content-block">
+          
+                <h3>
+                  Видеоплеер
+                </h3>
+          
+                <p>
+                  Видео должно воспроизводиться непосредственно на странице
+                  сайта через встроенный плеер внешней видеоплатформы.
+                </p>
+          
+                <ul class="requirements-list">
+                  <li>адаптация под ширину экрана;</li>
+                  <li>сохранение правильных пропорций видео;</li>
+                  <li>стандартные элементы управления воспроизведением;</li>
+                  <li>полноэкранный режим;</li>
+                  <li>понятное сообщение, если видео временно недоступно.</li>
+                </ul>
+          
+              </section>
+          
+              <section class="content-block">
+          
+                <h3>
+                  Мобильная версия
+                </h3>
+          
+                <p>
+                  На смартфонах карточки проповедей располагаются одной колонкой,
+                  а видеоплеер занимает всю доступную ширину страницы.
+                </p>
+          
+                <ul class="requirements-list">
+                  <li>крупные обложки видеозаписей;</li>
+                  <li>удобные элементы управления;</li>
+                  <li>читаемые названия и описания;</li>
+                  <li>простая навигация между материалами;</li>
+                  <li>отсутствие горизонтальной прокрутки.</li>
+                </ul>
+          
+              </section>
+          
+              <section class="content-block">
+          
+                <h3>
+                  Ожидаемый результат
+                </h3>
+          
+                <p>
+                  Пользователь сможет быстро найти интересующую проповедь,
+                  посмотреть её на любом устройстве и перейти к другим
+                  материалам этого проповедника или выбранной темы.
+                </p>
+          
+              </section>
+          
+            </div>
+          
+            <footer class="document-section__footer">
+          
+              <a class="section-link" href="#events">
+                ← Предыдущий раздел
+              </a>
+          
+              <a class="section-link section-link--next" href="#preacher-profile">
+                Следующий раздел →
+              </a>
+          
+            </footer>
+          
+          </section>
+    
+          <!-- Трансляции -->
+          <section class="document-section" id="preacher-profile">
+          
+            <header class="document-section__header">
+          
+              <p class="document-section__number">
+                Раздел 11
+              </p>
+          
+              <h2 class="document-section__title">
+                Страница «О проповеднике»
+              </h2>
+          
+              <p class="document-section__lead">
+                Персональная страница служителя с основной информацией
+                и подборкой связанных проповедей.
+              </p>
+          
+            </header>
+          
+            <div class="page-preview">
+          
+              <article class="page-preview__card">
+          
+                <h3 class="page-preview__title">
+                  Версия для компьютера
+                </h3>
+          
+                <img src="images/pk_verse/12_o_propovednike_pk.jpg" alt="Страница О проповеднике — версия для компьютера"
+                  class="page-preview__image" loading="lazy" width="1600" height="900">
+          
+              </article>
+          
+              <article class="page-preview__card">
+          
+                <h3 class="page-preview__title">
+                  Мобильная версия
+                </h3>
+          
+                <img src="images/mob_verse/12_o_propovednike_mob.jpg" alt="Страница О проповеднике — мобильная версия"
+                  class="page-preview__image" loading="lazy" width="900" height="1800">
+          
+              </article>
+          
+            </div>
+          
+            <div class="document-section__body">
+          
+              <section class="content-block">
+          
+                <h3>
+                  Назначение страницы
+                </h3>
+          
+                <p>
+                  Страница предназначена для знакомства посетителей
+                  с конкретным проповедником и его служением.
+                </p>
+          
+                <p>
+                  Она не является обязательной для каждого автора.
+                  Администратор сайта может создавать и заполнять такую страницу
+                  только при наличии необходимой информации.
+                </p>
+          
+              </section>
+          
+              <section class="content-block">
+          
+                <h3>
+                  Основная информация
+                </h3>
+          
+                <div class="structure-grid">
+          
+                  <article class="structure-card">
+                    <h4>Фотография</h4>
+                    <p>
+                      Качественная портретная фотография проповедника
+                      или служителя.
+                    </p>
+                  </article>
+          
+                  <article class="structure-card">
+                    <h4>Фамилия, имя и отчество</h4>
+                    <p>
+                      Полное имя отображается в заголовке персональной страницы.
+                    </p>
+                  </article>
+          
+                  <article class="structure-card">
+                    <h4>О проповеднике</h4>
+                    <p>
+                      Краткая биография, информация о служении,
+                      опыте и направлениях деятельности.
+                    </p>
+                  </article>
+          
+                  <article class="structure-card">
+                    <h4>Служение</h4>
+                    <p>
+                      При необходимости указывается должность,
+                      роль или направление служения в церкви.
+                    </p>
+                  </article>
+          
+                  <article class="structure-card">
+                    <h4>Связанные проповеди</h4>
+                    <p>
+                      Автоматическая подборка всех опубликованных материалов
+                      этого проповедника.
+                    </p>
+                  </article>
+          
+                  <article class="structure-card">
+                    <h4>Дополнительные ссылки</h4>
+                    <p>
+                      При необходимости можно разместить ссылки
+                      на связанные страницы и материалы.
+                    </p>
+                  </article>
+          
+                </div>
+          
+              </section>
+          
+              <section class="content-block">
+          
+                <h3>
+                  Блок проповедей
+                </h3>
+          
+                <p>
+                  Под основной информацией размещается список доступных
+                  проповедей выбранного служителя.
+                </p>
+          
+                <ul class="requirements-list">
+                  <li>обложка каждой проповеди;</li>
+                  <li>название материала;</li>
+                  <li>дата публикации или проведения;</li>
+                  <li>краткое описание;</li>
+                  <li>кнопка перехода к просмотру;</li>
+                  <li>постепенная загрузка большого количества материалов.</li>
+                </ul>
+          
+              </section>
+          
+              <section class="content-block">
+          
+                <h3>
+                  Требования к странице
+                </h3>
+          
+                <ul class="requirements-list">
+                  <li>единый внешний вид для всех проповедников;</li>
+                  <li>хорошо читаемая биография;</li>
+                  <li>корректное отображение длинного имени;</li>
+                  <li>качественное масштабирование фотографии;</li>
+                  <li>понятная связь со страницами проповедей;</li>
+                  <li>полная адаптация под мобильные устройства.</li>
+                </ul>
+          
+              </section>
+          
+              <section class="content-block">
+          
+                <h3>
+                  Мобильная версия
+                </h3>
+          
+                <p>
+                  На смартфонах фотография, имя, описание и список проповедей
+                  располагаются последовательно друг под другом.
+                </p>
+          
+                <ul class="requirements-list">
+                  <li>фотография не выходит за пределы экрана;</li>
+                  <li>биография удобно читается без увеличения страницы;</li>
+                  <li>карточки проповедей располагаются одной колонкой;</li>
+                  <li>кнопки имеют удобный размер для нажатия;</li>
+                  <li>отсутствует горизонтальная прокрутка.</li>
+                </ul>
+          
+              </section>
+          
+              <section class="content-block">
+          
+                <h3>
+                  Ожидаемый результат
+                </h3>
+          
+                <p>
+                  Посетитель сможет узнать основную информацию о проповеднике
+                  и быстро перейти ко всем доступным материалам с его участием.
+                </p>
+          
+              </section>
+          
+            </div>
+          
+            <footer class="document-section__footer">
+          
+              <a class="section-link" href="#sermons">
+                ← Предыдущий раздел
+              </a>
+          
+              <a class="section-link section-link--next" href="#broadcasts">
+                Следующий раздел →
+              </a>
+          
+            </footer>
+          
+          </section>
+
+          <section class="document-section" id="broadcasts">
+          
+            <header class="document-section__header">
+          
+              <p class="document-section__number">
+                Раздел 12
+              </p>
+          
+              <h2 class="document-section__title">
+                Раздел «Прямые трансляции»
+              </h2>
+          
+              <p class="document-section__lead">
+                Страница просмотра прямых эфиров и архива видеотрансляций
+                богослужений Церкви «Ковчег».
+              </p>
+          
+            </header>
+          
+            <div class="page-preview">
+          
+              <article class="page-preview__card">
+          
+                <h3 class="page-preview__title">
+                  Версия для компьютера
+                </h3>
+          
+                <img src="images/pk_verse/13_translyatsiya_pk.jpg" alt="Страница прямой трансляции — версия для компьютера"
+                  class="page-preview__image" loading="lazy" width="1600" height="900">
+          
+              </article>
+          
+              <article class="page-preview__card">
+          
+                <h3 class="page-preview__title">
+                  Мобильная версия
+                </h3>
+          
+                <img src="images/mob_verse/13_translyatsiya_mob.jpg" alt="Страница прямой трансляции — мобильная версия"
+                  class="page-preview__image" loading="lazy" width="900" height="1800">
+          
+              </article>
+          
+            </div>
+          
+            <div class="document-section__body">
+          
+              <section class="content-block">
+          
+                <h3>
+                  Назначение страницы
+                </h3>
+          
+                <p>
+                  Страница предназначена для просмотра прямых трансляций
+                  богослужений и других мероприятий церкви, а также
+                  для быстрого перехода к архивным видеозаписям.
+                </p>
+          
+              </section>
+          
+              <section class="content-block">
+          
+                <h3>
+                  Основные элементы страницы
+                </h3>
+          
+                <div class="structure-grid">
+          
+                  <article class="structure-card">
+                    <h4>Видеоплеер</h4>
+                    <p>
+                      Центральный блок страницы с воспроизведением
+                      текущей прямой трансляции.
+                    </p>
+                  </article>
+          
+                  <article class="structure-card">
+                    <h4>Статус эфира</h4>
+                    <p>
+                      Отображается информация о том, идёт ли трансляция
+                      в данный момент или эфир ещё не начался.
+                    </p>
+                  </article>
+          
+                  <article class="structure-card">
+                    <h4>Расписание</h4>
+                    <p>
+                      Ниже плеера отображается информация
+                      о ближайших прямых эфирах.
+                    </p>
+                  </article>
+          
+                  <article class="structure-card">
+                    <h4>Архив записей</h4>
+                    <p>
+                      После завершения трансляции запись автоматически
+                      становится доступной в архиве.
+                    </p>
+                  </article>
+          
+                  <article class="structure-card">
+                    <h4>Поделиться</h4>
+                    <p>
+                      Возможность быстро отправить ссылку
+                      на трансляцию другим людям.
+                    </p>
+                  </article>
+          
+                  <article class="structure-card">
+                    <h4>Связанные материалы</h4>
+                    <p>
+                      Ниже могут отображаться последние проповеди
+                      и записи предыдущих эфиров.
+                    </p>
+                  </article>
+          
+                </div>
+          
+              </section>
+          
+              <section class="content-block">
+          
+                <h3>
+                  Работа видеоплеера
+                </h3>
+          
+                <ul class="requirements-list">
+                  <li>автоматическая адаптация под размер экрана;</li>
+                  <li>сохранение правильных пропорций видео;</li>
+                  <li>полноэкранный режим просмотра;</li>
+                  <li>сообщение об отсутствии активной трансляции;</li>
+                  <li>быстрая загрузка страницы.</li>
+                </ul>
+          
+              </section>
+          
+              <section class="content-block">
+          
+                <h3>
+                  Мобильная версия
+                </h3>
+          
+                <p>
+                  На смартфонах видеоплеер располагается первым элементом
+                  страницы, после которого идут расписание и архив записей.
+                </p>
+          
+                <ul class="requirements-list">
+                  <li>крупный видеоплеер;</li>
+                  <li>удобные элементы управления;</li>
+                  <li>простая навигация между архивными видео;</li>
+                  <li>быстрая загрузка изображений;</li>
+                  <li>отсутствие горизонтальной прокрутки.</li>
+                </ul>
+          
+              </section>
+          
+              <section class="content-block">
+          
+                <h3>
+                  Ожидаемый результат
+                </h3>
+          
+                <p>
+                  Посетитель может без дополнительных действий посмотреть
+                  текущую трансляцию, узнать расписание следующих эфиров
+                  и открыть архив ранее прошедших богослужений.
+                </p>
+          
+              </section>
+          
+            </div>
+          
+            <footer class="document-section__footer">
+          
+              <a class="section-link" href="#preacher-profile">
+                ← Предыдущий раздел
+              </a>
+          
+              <a class="section-link section-link--next" href="#schedule">
+                Следующий раздел →
+              </a>
+          
+            </footer>
+          
+          </section>
+    
+          <!-- Расписание -->
+          <section class="document-section" id="schedule">
+          
+            <header class="document-section__header">
+          
+              <p class="document-section__number">
+                Раздел 13
+              </p>
+          
+              <h2 class="document-section__title">
+                Раздел «Расписание»
+              </h2>
+          
+              <p class="document-section__lead">
+                Страница с актуальным расписанием богослужений,
+                домашних групп и других регулярных мероприятий.
+              </p>
+          
+            </header>
+          
+            <div class="page-preview">
+          
+              <article class="page-preview__card">
+          
+                <h3 class="page-preview__title">
+                  Версия для компьютера
+                </h3>
+          
+                <img src="images/pk_verse/10_raspisaniya_pk.jpg" alt="Страница Расписание — версия для компьютера"
+                  class="page-preview__image" loading="lazy" width="1600" height="900">
+          
+              </article>
+          
+              <article class="page-preview__card">
+          
+                <h3 class="page-preview__title">
+                  Мобильная версия
+                </h3>
+          
+                <img src="images/mob_verse/10_raspisaniya_mob.jpg" alt="Страница Расписание — мобильная версия"
+                  class="page-preview__image" loading="lazy" width="900" height="1800">
+          
+              </article>
+          
+            </div>
+          
+            <div class="document-section__body">
+          
+              <section class="content-block">
+          
+                <h3>
+                  Назначение страницы
+                </h3>
+          
+                <p>
+                  Страница предназначена для отображения актуального
+                  расписания всех регулярных и специальных мероприятий
+                  Церкви «Ковчег».
+                </p>
+          
+                <p>
+                  Посетитель должен быстро определить дату, время и место
+                  проведения интересующего мероприятия.
+                </p>
+          
+              </section>
+          
+              <section class="content-block">
+          
+                <h3>
+                  Основные элементы страницы
+                </h3>
+          
+                <div class="structure-grid">
+          
+                  <article class="structure-card">
+                    <h4>Регулярные богослужения</h4>
+                    <p>
+                      Основное расписание воскресных и будничных
+                      богослужений.
+                    </p>
+                  </article>
+          
+                  <article class="structure-card">
+                    <h4>Домашние группы</h4>
+                    <p>
+                      Время проведения домашних встреч и малых групп.
+                    </p>
+                  </article>
+          
+                  <article class="structure-card">
+                    <h4>Молодёжные встречи</h4>
+                    <p>
+                      Информация о регулярных мероприятиях
+                      молодёжного служения.
+                    </p>
+                  </article>
+          
+                  <article class="structure-card">
+                    <h4>Детское служение</h4>
+                    <p>
+                      Расписание занятий и мероприятий
+                      для детей различных возрастов.
+                    </p>
+                  </article>
+          
+                  <article class="structure-card">
+                    <h4>Специальные мероприятия</h4>
+                    <p>
+                      Конференции, праздничные служения,
+                      семинары и другие события.
+                    </p>
+                  </article>
+          
+                  <article class="structure-card">
+                    <h4>Изменения расписания</h4>
+                    <p>
+                      Временные переносы, отмены или изменение времени
+                      проведения мероприятий.
+                    </p>
+                  </article>
+          
+                </div>
+          
+              </section>
+          
+              <section class="content-block">
+          
+                <h3>
+                  Требования к отображению
+                </h3>
+          
+                <ul class="requirements-list">
+                  <li>хронологический порядок мероприятий;</li>
+                  <li>хорошо заметные дата и время;</li>
+                  <li>понятное разделение по категориям;</li>
+                  <li>единый стиль оформления;</li>
+                  <li>простое обновление информации администраторами;</li>
+                  <li>адаптация под любые размеры экранов.</li>
+                </ul>
+          
+              </section>
+          
+              <section class="content-block">
+          
+                <h3>
+                  Мобильная версия
+                </h3>
+          
+                <p>
+                  На мобильных устройствах расписание отображается
+                  последовательными карточками, удобными для просмотра
+                  при вертикальной прокрутке.
+                </p>
+          
+                <ul class="requirements-list">
+                  <li>крупные интервалы между карточками;</li>
+                  <li>удобное отображение даты и времени;</li>
+                  <li>хорошо читаемые заголовки;</li>
+                  <li>простая навигация;</li>
+                  <li>отсутствие горизонтальной прокрутки.</li>
+                </ul>
+          
+              </section>
+          
+              <section class="content-block">
+          
+                <h3>
+                  Ожидаемый результат
+                </h3>
+          
+                <p>
+                  Посетитель сможет быстро узнать расписание всех
+                  богослужений и мероприятий, не тратя время
+                  на поиск нужной информации.
+                </p>
+          
+              </section>
+          
+            </div>
+          
+            <footer class="document-section__footer">
+          
+              <a class="section-link" href="#broadcasts">
+                ← Предыдущий раздел
+              </a>
+          
+              <a class="section-link section-link--next" href="#donations">
+                Следующий раздел →
+              </a>
+          
+            </footer>
+          
+          </section>
+    
+          <!-- Пожертвования -->
+          <section class="document-section" id="donations">
+          
+            <header class="document-section__header">
+          
+              <p class="document-section__number">
+                Раздел 14
+              </p>
+          
+              <h2 class="document-section__title">
+                Раздел «Пожертвования»
+              </h2>
+          
+              <p class="document-section__lead">
+                Страница с понятной информацией о добровольной финансовой
+                поддержке служения Церкви «Ковчег».
+              </p>
+          
+            </header>
+          
+            <div class="page-preview">
+          
+              <article class="page-preview__card">
+          
+                <h3 class="page-preview__title">
+                  Версия для компьютера
+                </h3>
+          
+                <img src="images/pk_verse/16_pozhertvovaniya_pk.jpg" alt="Страница Пожертвования — версия для компьютера"
+                  class="page-preview__image" loading="lazy" width="1600" height="900">
+          
+              </article>
+          
+              <article class="page-preview__card">
+          
+                <h3 class="page-preview__title">
+                  Мобильная версия
+                </h3>
+          
+                <img src="images/mob_verse/16_pozhertvovaniya_mob.jpg" alt="Страница Пожертвования — мобильная версия"
+                  class="page-preview__image" loading="lazy" width="900" height="1800">
+          
+              </article>
+          
+            </div>
+          
+            <div class="document-section__body">
+          
+              <section class="content-block">
+          
+                <h3>
+                  Назначение страницы
+                </h3>
+          
+                <p>
+                  Страница предназначена для посетителей, которые хотят
+                  добровольно поддержать служение церкви.
+                </p>
+          
+                <p>
+                  Вся информация должна быть представлена простым и понятным
+                  языком, без давления и сложных действий.
+                </p>
+          
+              </section>
+          
+              <section class="content-block">
+          
+                <h3>
+                  Основные элементы страницы
+                </h3>
+          
+                <div class="structure-grid">
+          
+                  <article class="structure-card">
+                    <h4>Вводный текст</h4>
+                    <p>
+                      Краткое объяснение назначения пожертвований
+                      и принципа добровольности.
+                    </p>
+                  </article>
+          
+                  <article class="structure-card">
+                    <h4>Способы пожертвования</h4>
+                    <p>
+                      Доступные варианты перевода денежных средств
+                      с понятными инструкциями.
+                    </p>
+                  </article>
+          
+                  <article class="structure-card">
+                    <h4>Банковские реквизиты</h4>
+                    <p>
+                      Полные и актуальные реквизиты организации
+                      для самостоятельного перевода.
+                    </p>
+                  </article>
+          
+                  <article class="structure-card">
+                    <h4>Назначение платежа</h4>
+                    <p>
+                      Подсказка о правильном заполнении назначения
+                      перевода при необходимости.
+                    </p>
+                  </article>
+          
+                  <article class="structure-card">
+                    <h4>Копирование данных</h4>
+                    <p>
+                      Возможность быстро скопировать номер счёта,
+                      карты или другие реквизиты.
+                    </p>
+                  </article>
+          
+                  <article class="structure-card">
+                    <h4>Контакт для вопросов</h4>
+                    <p>
+                      Способ связи на случай возникновения вопросов
+                      по переводу или реквизитам.
+                    </p>
+                  </article>
+          
+                </div>
+          
+              </section>
+          
+              <section class="content-block">
+          
+                <h3>
+                  Требования к странице
+                </h3>
+          
+                <ul class="requirements-list">
+                  <li>пожертвования обозначаются как добровольные;</li>
+                  <li>реквизиты отображаются крупно и разборчиво;</li>
+                  <li>важные данные можно быстро скопировать;</li>
+                  <li>все инструкции написаны простым языком;</li>
+                  <li>не используются навязчивые сообщения;</li>
+                  <li>страница корректно работает на мобильных устройствах.</li>
+                </ul>
+          
+              </section>
+          
+              <section class="content-block">
+          
+                <h3>
+                  Безопасность и доверие
+                </h3>
+          
+                <p>
+                  Страница должна вызывать доверие и ясно показывать,
+                  что посетитель находится на официальном сайте церкви.
+                </p>
+          
+                <ul class="requirements-list">
+                  <li>используются только актуальные реквизиты;</li>
+                  <li>отсутствуют сторонние рекламные блоки;</li>
+                  <li>указано официальное наименование получателя;</li>
+                  <li>передача данных защищена безопасным соединением;</li>
+                  <li>контактная информация легко проверяется.</li>
+                </ul>
+          
+              </section>
+          
+              <section class="content-block">
+          
+                <h3>
+                  Мобильная версия
+                </h3>
+          
+                <p>
+                  На смартфонах реквизиты и способы пожертвования располагаются
+                  отдельными последовательными блоками.
+                </p>
+          
+                <ul class="requirements-list">
+                  <li>данные не выходят за пределы экрана;</li>
+                  <li>длинные номера корректно переносятся;</li>
+                  <li>кнопки копирования удобно нажимаются пальцем;</li>
+                  <li>текст остаётся читаемым без увеличения;</li>
+                  <li>отсутствует горизонтальная прокрутка.</li>
+                </ul>
+          
+              </section>
+          
+              <section class="content-block">
+          
+                <h3>
+                  Ожидаемый результат
+                </h3>
+          
+                <p>
+                  Посетитель сможет быстро выбрать удобный способ поддержки,
+                  получить необходимые реквизиты и выполнить перевод
+                  без затруднений.
+                </p>
+          
+              </section>
+          
+            </div>
+          
+            <footer class="document-section__footer">
+          
+              <a class="section-link" href="#schedule">
+                ← Предыдущий раздел
+              </a>
+          
+              <a class="section-link section-link--next" href="#prayer-needs">
+                Следующий раздел →
+              </a>
+          
+            </footer>
+          
+          </section>
+    
+          <!-- Молитвенные нужды -->
+          <section class="document-section" id="prayer-needs">
+          
+            <header class="document-section__header">
+          
+              <p class="document-section__number">
+                Раздел 15
+              </p>
+          
+              <h2 class="document-section__title">
+                Раздел «Молитвенные нужды»
+              </h2>
+          
+              <p class="document-section__lead">
+                Страница для отправки личной молитвенной просьбы
+                служителям Церкви «Ковчег».
+              </p>
+          
+            </header>
+          
+            <div class="page-preview">
+          
+              <article class="page-preview__card">
+          
+                <h3 class="page-preview__title">
+                  Версия для компьютера
+                </h3>
+          
+                <img src="images/pk_verse/17_molitvennye_nuzhdy_pk.jpg" alt="Страница Молитвенные нужды — версия для компьютера"
+                  class="page-preview__image" loading="lazy" width="1600" height="900">
+          
+              </article>
+          
+              <article class="page-preview__card">
+          
+                <h3 class="page-preview__title">
+                  Мобильная версия
+                </h3>
+          
+                <img src="images/mob_verse/17_molitvennye_nuzhdy_mob.jpg" alt="Страница Молитвенные нужды — мобильная версия"
+                  class="page-preview__image" loading="lazy" width="900" height="1800">
+          
+              </article>
+          
+            </div>
+          
+            <div class="document-section__body">
+          
+              <section class="content-block">
+          
+                <h3>
+                  Назначение страницы
+                </h3>
+          
+                <p>
+                  Страница позволяет посетителю отправить молитвенную просьбу,
+                  чтобы служители церкви могли молиться о его ситуации.
+                </p>
+          
+                <p>
+                  Форма должна быть простой, понятной и не требовать
+                  от пользователя лишней личной информации.
+                </p>
+          
+              </section>
+          
+              <section class="content-block">
+          
+                <h3>
+                  Основные элементы страницы
+                </h3>
+          
+                <div class="structure-grid">
+          
+                  <article class="structure-card">
+                    <h4>Вступительный текст</h4>
+                    <p>
+                      Короткое объяснение назначения страницы
+                      и принципа конфиденциальности.
+                    </p>
+                  </article>
+          
+                  <article class="structure-card">
+                    <h4>Имя</h4>
+                    <p>
+                      Пользователь может указать имя
+                      или отправить просьбу анонимно.
+                    </p>
+                  </article>
+          
+                  <article class="structure-card">
+                    <h4>Текст просьбы</h4>
+                    <p>
+                      Основное многострочное поле для подробного
+                      описания молитвенной нужды.
+                    </p>
+                  </article>
+          
+                  <article class="structure-card">
+                    <h4>Обратная связь</h4>
+                    <p>
+                      При необходимости посетитель может оставить
+                      телефон или адрес электронной почты.
+                    </p>
+                  </article>
+          
+                  <article class="structure-card">
+                    <h4>Анонимная отправка</h4>
+                    <p>
+                      Возможность не указывать личные данные
+                      и сохранить полную анонимность.
+                    </p>
+                  </article>
+          
+                  <article class="structure-card">
+                    <h4>Подтверждение отправки</h4>
+                    <p>
+                      После отправки пользователь видит понятное сообщение
+                      о том, что просьба принята.
+                    </p>
+                  </article>
+          
+                </div>
+          
+              </section>
+          
+              <section class="content-block">
+          
+                <h3>
+                  Поля формы
+                </h3>
+          
+                <ul class="requirements-list">
+                  <li>имя — необязательное поле;</li>
+                  <li>текст молитвенной нужды — обязательное поле;</li>
+                  <li>телефон — необязательное поле;</li>
+                  <li>электронная почта — необязательное поле;</li>
+                  <li>переключатель анонимной отправки;</li>
+                  <li>согласие с обработкой персональных данных при их указании;</li>
+                  <li>кнопка отправки формы.</li>
+                </ul>
+          
+              </section>
+          
+              <section class="content-block">
+          
+                <h3>
+                  Проверка формы
+                </h3>
+          
+                <ul class="requirements-list">
+                  <li>
+                    нельзя отправить пустой текст молитвенной нужды;
+                  </li>
+                  <li>
+                    ошибки отображаются рядом с соответствующими полями;
+                  </li>
+                  <li>
+                    введённые данные не исчезают после ошибки;
+                  </li>
+                  <li>
+                    во время отправки кнопка временно блокируется;
+                  </li>
+                  <li>
+                    после успешной отправки форма очищается;
+                  </li>
+                  <li>
+                    пользователь получает понятное сообщение при ошибке.
+                  </li>
+                </ul>
+          
+              </section>
+          
+              <section class="content-block">
+          
+                <h3>
+                  Конфиденциальность
+                </h3>
+          
+                <p>
+                  Пользователь должен понимать, кому будет доступна отправленная
+                  информация и как она будет использоваться.
+                </p>
+          
+                <ul class="requirements-list">
+                  <li>просьбы не публикуются на сайте автоматически;</li>
+                  <li>личные данные не показываются другим посетителям;</li>
+                  <li>анонимная отправка не требует имени и контактов;</li>
+                  <li>форма защищается от автоматической отправки спама;</li>
+                  <li>информация передаётся через защищённое соединение.</li>
+                </ul>
+          
+              </section>
+          
+              <section class="content-block">
+          
+                <h3>
+                  Мобильная версия
+                </h3>
+          
+                <p>
+                  На смартфонах все поля формы располагаются одной колонкой
+                  и занимают всю доступную ширину страницы.
+                </p>
+          
+                <ul class="requirements-list">
+                  <li>удобный размер полей ввода;</li>
+                  <li>крупная кнопка отправки;</li>
+                  <li>понятные подписи и подсказки;</li>
+                  <li>корректное открытие экранной клавиатуры;</li>
+                  <li>отсутствие горизонтальной прокрутки.</li>
+                </ul>
+          
+              </section>
+          
+              <section class="content-block">
+          
+                <h3>
+                  Ожидаемый результат
+                </h3>
+          
+                <p>
+                  Посетитель сможет спокойно и быстро отправить молитвенную
+                  просьбу, сохранить анонимность и получить подтверждение,
+                  что обращение принято.
+                </p>
+          
+              </section>
+          
+            </div>
+          
+            <footer class="document-section__footer">
+          
+              <a class="section-link" href="#donations">
+                ← Предыдущий раздел
+              </a>
+          
+              <a class="section-link section-link--next" href="#contacts">
+                Следующий раздел →
+              </a>
+          
+            </footer>
+          
+          </section>
+    
+          <!-- Контакты -->
+          <section class="document-section" id="contacts">
+          
+            <header class="document-section__header">
+          
+              <p class="document-section__number">
+                Раздел 16
+              </p>
+          
+              <h2 class="document-section__title">
+                Раздел «Контакты»
+              </h2>
+          
+              <p class="document-section__lead">
+                Страница с адресом церкви, способами связи,
+                картой и информацией для посещения.
+              </p>
+          
+            </header>
+          
+            <div class="page-preview">
+          
+              <article class="page-preview__card">
+          
+                <h3 class="page-preview__title">
+                  Версия для компьютера
+                </h3>
+          
+                <img src="images/pk_verse/15_kontakty_pk.jpg" alt="Страница Контакты — версия для компьютера"
+                  class="page-preview__image" loading="lazy" width="1600" height="900">
+          
+              </article>
+          
+              <article class="page-preview__card">
+          
+                <h3 class="page-preview__title">
+                  Мобильная версия
+                </h3>
+          
+                <img src="images/mob_verse/15_kontakty_mob.jpg" alt="Страница Контакты — мобильная версия"
+                  class="page-preview__image" loading="lazy" width="900" height="1800">
+          
+              </article>
+          
+            </div>
+          
+            <div class="document-section__body">
+          
+              <section class="content-block">
+          
+                <h3>
+                  Назначение страницы
+                </h3>
+          
+                <p>
+                  Страница помогает посетителю быстро узнать,
+                  где находится церковь, как с ней связаться
+                  и каким способом добраться до места проведения богослужений.
+                </p>
+          
+              </section>
+          
+              <section class="content-block">
+          
+                <h3>
+                  Основные элементы страницы
+                </h3>
+          
+                <div class="structure-grid">
+          
+                  <article class="structure-card">
+                    <h4>Адрес</h4>
+                    <p>
+                      Полный почтовый адрес церкви с понятным
+                      указанием города, улицы и здания.
+                    </p>
+                  </article>
+          
+                  <article class="structure-card">
+                    <h4>Телефон</h4>
+                    <p>
+                      Основной контактный номер с возможностью
+                      совершить звонок с мобильного устройства.
+                    </p>
+                  </article>
+          
+                  <article class="structure-card">
+                    <h4>Электронная почта</h4>
+                    <p>
+                      Официальный адрес электронной почты
+                      для общих обращений.
+                    </p>
+                  </article>
+          
+                  <article class="structure-card">
+                    <h4>Социальные сети</h4>
+                    <p>
+                      Ссылки на официальные страницы церкви
+                      в социальных сетях и мессенджерах.
+                    </p>
+                  </article>
+          
+                  <article class="structure-card">
+                    <h4>Карта</h4>
+                    <p>
+                      Интерактивная карта с отмеченным местоположением
+                      здания церкви.
+                    </p>
+                  </article>
+          
+                  <article class="structure-card">
+                    <h4>Построение маршрута</h4>
+                    <p>
+                      Кнопка перехода в картографический сервис
+                      для построения маршрута.
+                    </p>
+                  </article>
+          
+                </div>
+          
+              </section>
+          
+              <section class="content-block">
+          
+                <h3>
+                  Дополнительная информация
+                </h3>
+          
+                <ul class="requirements-list">
+                  <li>актуальное расписание богослужений;</li>
+                  <li>информация о парковке;</li>
+                  <li>описание входа в здание;</li>
+                  <li>ориентиры для первого посещения;</li>
+                  <li>данные об общественном транспорте;</li>
+                  <li>контакт ответственного служителя при необходимости.</li>
+                </ul>
+          
+              </section>
+          
+              <section class="content-block">
+          
+                <h3>
+                  Интерактивная карта
+                </h3>
+          
+                <p>
+                  Карта должна помогать посетителю визуально определить
+                  расположение церкви и открыть маршрут
+                  в установленном на устройстве приложении.
+                </p>
+          
+                <ul class="requirements-list">
+                  <li>карта адаптируется под ширину страницы;</li>
+                  <li>местоположение отмечается заметным маркером;</li>
+                  <li>доступна кнопка построения маршрута;</li>
+                  <li>при недоступности карты адрес остаётся видимым;</li>
+                  <li>карта не должна замедлять первоначальную загрузку страницы.</li>
+                </ul>
+          
+              </section>
+          
+              <section class="content-block">
+          
+                <h3>
+                  Мобильная версия
+                </h3>
+          
+                <p>
+                  На смартфонах контактные данные отображаются отдельными
+                  понятными блоками, а карта занимает всю доступную ширину.
+                </p>
+          
+                <ul class="requirements-list">
+                  <li>номер телефона открывает приложение для звонка;</li>
+                  <li>электронная почта открывает форму нового письма;</li>
+                  <li>адрес можно скопировать;</li>
+                  <li>кнопка маршрута удобно нажимается пальцем;</li>
+                  <li>социальные ссылки имеют крупную область нажатия.</li>
+                </ul>
+          
+              </section>
+          
+              <section class="content-block">
+          
+                <h3>
+                  Ожидаемый результат
+                </h3>
+          
+                <p>
+                  Посетитель сможет быстро связаться с церковью,
+                  определить её местоположение и построить маршрут
+                  без необходимости искать информацию в других источниках.
+                </p>
+          
+              </section>
+          
+            </div>
+          
+            <footer class="document-section__footer">
+          
+              <a class="section-link" href="#prayer-needs">
+                ← Предыдущий раздел
+              </a>
+          
+              <a class="section-link section-link--next" href="#search">
+                Следующий раздел →
+              </a>
+          
+            </footer>
+          
+          </section>
+    
+          <!-- Поиск -->
+          <section class="document-section" id="search">
+          
+            <header class="document-section__header">
+          
+              <p class="document-section__number">
+                Раздел 17
+              </p>
+          
+              <h2 class="document-section__title">
+                Раздел «Поиск»
+              </h2>
+          
+              <p class="document-section__lead">
+                Единый поиск по основным материалам и страницам сайта
+                Церкви «Ковчег».
+              </p>
+          
+            </header>
+          
+            <div class="page-preview">
+          
+              <article class="page-preview__card">
+          
+                <h3 class="page-preview__title">
+                  Версия для компьютера
+                </h3>
+          
+                <img src="images/pk_verse/18_poisk_pk.jpg" alt="Страница поиска — версия для компьютера"
+                  class="page-preview__image" loading="lazy" width="1600" height="900">
+          
+              </article>
+          
+              <article class="page-preview__card">
+          
+                <h3 class="page-preview__title">
+                  Мобильная версия
+                </h3>
+          
+                <img src="images/mob_verse/18_poisk_mob.jpg" alt="Страница поиска — мобильная версия" class="page-preview__image"
+                  loading="lazy" width="900" height="1800">
+          
+              </article>
+          
+            </div>
+          
+            <div class="document-section__body">
+          
+              <section class="content-block">
+          
+                <h3>
+                  Назначение поиска
+                </h3>
+          
+                <p>
+                  Поиск помогает посетителю быстро находить нужную информацию,
+                  не просматривая вручную все разделы сайта.
+                </p>
+          
+                <p>
+                  Он должен работать по основным материалам сайта
+                  и показывать результаты в одном общем списке.
+                </p>
+          
+              </section>
+          
+              <section class="content-block">
+          
+                <h3>
+                  Где доступен поиск
+                </h3>
+          
+                <div class="structure-grid">
+          
+                  <article class="structure-card">
+                    <h4>Шапка сайта</h4>
+                    <p>
+                      Кнопка поиска постоянно доступна
+                      в верхней части сайта.
+                    </p>
+                  </article>
+          
+                  <article class="structure-card">
+                    <h4>Страница результатов</h4>
+                    <p>
+                      После ввода запроса открывается отдельная страница
+                      со всеми найденными материалами.
+                    </p>
+                  </article>
+          
+                  <article class="structure-card">
+                    <h4>Мобильное меню</h4>
+                    <p>
+                      На смартфонах доступ к поиску сохраняется
+                      внутри открытого меню или шапки.
+                    </p>
+                  </article>
+          
+                </div>
+          
+              </section>
+          
+              <section class="content-block">
+          
+                <h3>
+                  По каким материалам выполняется поиск
+                </h3>
+          
+                <ul class="requirements-list">
+                  <li>новости;</li>
+                  <li>события;</li>
+                  <li>проповеди;</li>
+                  <li>проповедники;</li>
+                  <li>служения;</li>
+                  <li>информационные страницы;</li>
+                  <li>документы и дополнительные материалы.</li>
+                </ul>
+          
+              </section>
+          
+              <section class="content-block">
+          
+                <h3>
+                  Страница результатов
+                </h3>
+          
+                <p>
+                  Каждый найденный материал отображается отдельным элементом
+                  с основной информацией и ссылкой на исходную страницу.
+                </p>
+          
+                <div class="structure-grid">
+          
+                  <article class="structure-card">
+                    <h4>Тип материала</h4>
+                    <p>
+                      Пользователь видит, к какому разделу относится
+                      найденный результат.
+                    </p>
+                  </article>
+          
+                  <article class="structure-card">
+                    <h4>Заголовок</h4>
+                    <p>
+                      Название материала является ссылкой
+                      на соответствующую страницу.
+                    </p>
+                  </article>
+          
+                  <article class="structure-card">
+                    <h4>Краткое описание</h4>
+                    <p>
+                      Показывается небольшой фрагмент текста,
+                      связанный с поисковым запросом.
+                    </p>
+                  </article>
+          
+                  <article class="structure-card">
+                    <h4>Изображение</h4>
+                    <p>
+                      Для новостей, событий и проповедей
+                      может отображаться обложка.
+                    </p>
+                  </article>
+          
+                  <article class="structure-card">
+                    <h4>Дата</h4>
+                    <p>
+                      Для материалов с датой публикации
+                      отображается соответствующая информация.
+                    </p>
+                  </article>
+          
+                  <article class="structure-card">
+                    <h4>Подсветка запроса</h4>
+                    <p>
+                      Найденные слова могут визуально выделяться
+                      в заголовках и описаниях.
+                    </p>
+                  </article>
+          
+                </div>
+          
+              </section>
+          
+              <section class="content-block">
+          
+                <h3>
+                  Фильтрация результатов
+                </h3>
+          
+                <p>
+                  При большом количестве результатов пользователь сможет
+                  ограничить выдачу определённым типом материалов.
+                </p>
+          
+                <ul class="requirements-list">
+                  <li>все результаты;</li>
+                  <li>новости;</li>
+                  <li>события;</li>
+                  <li>проповеди;</li>
+                  <li>страницы;</li>
+                  <li>служения.</li>
+                </ul>
+          
+              </section>
+          
+              <section class="content-block">
+          
+                <h3>
+                  Состояния поиска
+                </h3>
+          
+                <ul class="requirements-list">
+                  <li>
+                    до ввода запроса отображается понятная подсказка;
+                  </li>
+                  <li>
+                    во время поиска показывается индикатор загрузки;
+                  </li>
+                  <li>
+                    при наличии результатов отображается их количество;
+                  </li>
+                  <li>
+                    при отсутствии результатов выводится понятное сообщение;
+                  </li>
+                  <li>
+                    пользователь может изменить запрос без возврата назад;
+                  </li>
+                  <li>
+                    ошибки загрузки не приводят к пустому экрану.
+                  </li>
+                </ul>
+          
+              </section>
+          
+              <section class="content-block">
+          
+                <h3>
+                  Мобильная версия
+                </h3>
+          
+                <p>
+                  На смартфонах поле поиска занимает доступную ширину,
+                  а результаты располагаются одной колонкой.
+                </p>
+          
+                <ul class="requirements-list">
+                  <li>крупное поле ввода;</li>
+                  <li>удобная кнопка очистки запроса;</li>
+                  <li>фильтры не выходят за пределы экрана;</li>
+                  <li>результаты легко нажимаются пальцем;</li>
+                  <li>сохраняется введённый запрос;</li>
+                  <li>отсутствует горизонтальная прокрутка.</li>
+                </ul>
+          
+              </section>
+          
+              <section class="content-block">
+          
+                <h3>
+                  Ожидаемый результат
+                </h3>
+          
+                <p>
+                  Посетитель сможет ввести несколько слов, быстро получить
+                  подходящие результаты и перейти к нужному материалу
+                  независимо от его расположения в структуре сайта.
+                </p>
+          
+              </section>
+          
+            </div>
+          
+            <footer class="document-section__footer">
+          
+              <a class="section-link" href="#contacts">
+                ← Предыдущий раздел
+              </a>
+          
+              <a class="section-link section-link--next" href="#additional-pages">
+                Следующий раздел →
+              </a>
+          
+            </footer>
+          
+          </section>
+    
+          <!-- Дополнительные страницы -->
+          <section class="document-section" id="additional-pages">
+          
+            <header class="document-section__header">
+          
+              <p class="document-section__number">
+                Раздел 18
+              </p>
+          
+              <h2 class="document-section__title">
+                Дополнительные страницы
+              </h2>
+          
+              <p class="document-section__lead">
+                Универсальные информационные страницы,
+                создаваемые администраторами сайта.
+              </p>
+          
+            </header>
+          
+            <div class="page-preview">
+          
+              <article class="page-preview__card">
+          
+                <h3 class="page-preview__title">
+                  Версия для компьютера
+                </h3>
+          
+                <img src="images/pk_verse/19_istoriya_tserkvi_pk.jpg"
+                  alt="Дополнительная информационная страница — версия для компьютера" class="page-preview__image" loading="lazy"
+                  width="1600" height="900">
+          
+              </article>
+          
+              <article class="page-preview__card">
+          
+                <h3 class="page-preview__title">
+                  Мобильная версия
+                </h3>
+          
+                <img src="images/mob_verse/19_istoriya_tserkvi_mob.jpg"
+                  alt="Дополнительная информационная страница — мобильная версия" class="page-preview__image" loading="lazy"
+                  width="900" height="1800">
+          
+              </article>
+          
+            </div>
+          
+            <div class="document-section__body">
+          
+              <section class="content-block">
+          
+                <h3>
+                  Назначение раздела
+                </h3>
+          
+                <p>
+                  Помимо основных разделов сайта предусмотрена возможность
+                  создавать дополнительные информационные страницы без
+                  привлечения разработчиков.
+                </p>
+          
+                <p>
+                  Все такие страницы используют единый шаблон оформления,
+                  благодаря чему сохраняется целостный внешний вид сайта.
+                </p>
+          
+              </section>
+          
+              <section class="content-block">
+          
+                <h3>
+                  Возможные страницы
+                </h3>
+          
+                <div class="structure-grid">
+          
+                  <article class="structure-card">
+                    <h4>История церкви</h4>
+                    <p>
+                      Подробная история возникновения и развития общины.
+                    </p>
+                  </article>
+          
+                  <article class="structure-card">
+                    <h4>Видение</h4>
+                    <p>
+                      Стратегия развития и основные направления служения.
+                    </p>
+                  </article>
+          
+                  <article class="structure-card">
+                    <h4>Документы</h4>
+                    <p>
+                      Устав, внутренние документы и официальные материалы.
+                    </p>
+                  </article>
+          
+                  <article class="structure-card">
+                    <h4>Реквизиты</h4>
+                    <p>
+                      Юридическая информация и банковские данные организации.
+                    </p>
+                  </article>
+          
+                  <article class="structure-card">
+                    <h4>Ответы на вопросы</h4>
+                    <p>
+                      Раздел с наиболее часто задаваемыми вопросами.
+                    </p>
+                  </article>
+          
+                  <article class="structure-card">
+                    <h4>Любые другие страницы</h4>
+                    <p>
+                      Администратор может создавать новые информационные
+                      материалы по мере необходимости.
+                    </p>
+                  </article>
+          
+                </div>
+          
+              </section>
+          
+              <section class="content-block">
+          
+                <h3>
+                  Возможности оформления
+                </h3>
+          
+                <ul class="requirements-list">
+                  <li>заголовки нескольких уровней;</li>
+                  <li>обычный текст;</li>
+                  <li>фотографии;</li>
+                  <li>галереи изображений;</li>
+                  <li>таблицы;</li>
+                  <li>списки;</li>
+                  <li>цитаты;</li>
+                  <li>видеоматериалы;</li>
+                  <li>кнопки и ссылки;</li>
+                  <li>вложенные информационные блоки.</li>
+                </ul>
+          
+              </section>
+          
+              <section class="content-block">
+          
+                <h3>
+                  Требования к оформлению
+                </h3>
+          
+                <ul class="requirements-list">
+                  <li>единый дизайн всех страниц;</li>
+                  <li>хорошая читаемость длинных материалов;</li>
+                  <li>автоматическая адаптация изображений;</li>
+                  <li>простая навигация внутри страницы;</li>
+                  <li>быстрая загрузка содержимого;</li>
+                  <li>полная адаптация под мобильные устройства.</li>
+                </ul>
+          
+              </section>
+          
+              <section class="content-block">
+          
+                <h3>
+                  Ожидаемый результат
+                </h3>
+          
+                <p>
+                  Любая новая информационная страница будет автоматически
+                  выглядеть частью единого сайта и не потребует отдельной
+                  разработки дизайна.
+                </p>
+          
+              </section>
+          
+            </div>
+          
+            <footer class="document-section__footer">
+          
+              <a class="section-link" href="#search">
+                ← Предыдущий раздел
+              </a>
+          
+              <a class="section-link section-link--next" href="#site-footer-section">
+                Следующий раздел →
+              </a>
+          
+            </footer>
+          
+          </section>
+    
+          <!-- Футер -->
+          <section class="document-section" id="site-footer-section">
+          
+            <header class="document-section__header">
+          
+              <p class="document-section__number">
+                Раздел 19
+              </p>
+          
+              <h2 class="document-section__title">
+                Футер сайта
+              </h2>
+          
+              <p class="document-section__lead">
+                Нижняя часть сайта с основными ссылками,
+                контактами и дополнительной информацией.
+              </p>
+          
+            </header>
+          
+            <div class="page-preview">
+          
+              <article class="page-preview__card">
+          
+                <h3 class="page-preview__title">
+                  Версия для компьютера
+                </h3>
+          
+                <img src="images/pk_verse/21_futer_pk.jpg" alt="Футер сайта — версия для компьютера" class="page-preview__image"
+                  loading="lazy" width="1600" height="900">
+          
+              </article>
+          
+              <article class="page-preview__card">
+          
+                <h3 class="page-preview__title">
+                  Мобильная версия
+                </h3>
+          
+                <img src="images/mob_verse/21_futer_mob.jpg" alt="Футер сайта — мобильная версия" class="page-preview__image"
+                  loading="lazy" width="900" height="1800">
+          
+              </article>
+          
+            </div>
+          
+            <div class="document-section__body">
+          
+              <section class="content-block">
+          
+                <h3>
+                  Назначение футера
+                </h3>
+          
+                <p>
+                  Футер завершает каждую страницу сайта и помогает посетителю
+                  быстро перейти к основным разделам, найти контакты
+                  и получить дополнительную информацию о церкви.
+                </p>
+          
+                <p>
+                  Он отображается одинаково на всех страницах сайта
+                  и сохраняет единый визуальный стиль проекта.
+                </p>
+          
+              </section>
+          
+              <section class="content-block">
+          
+                <h3>
+                  Основные элементы футера
+                </h3>
+          
+                <div class="structure-grid">
+          
+                  <article class="structure-card">
+                    <h4>Логотип церкви</h4>
+                    <p>
+                      Логотип или название Церкви «Ковчег»
+                      с переходом на главную страницу.
+                    </p>
+                  </article>
+          
+                  <article class="structure-card">
+                    <h4>Краткая информация</h4>
+                    <p>
+                      Небольшое описание церкви или её основного служения.
+                    </p>
+                  </article>
+          
+                  <article class="structure-card">
+                    <h4>Навигация</h4>
+                    <p>
+                      Ссылки на основные разделы сайта,
+                      доступные из любой страницы.
+                    </p>
+                  </article>
+          
+                  <article class="structure-card">
+                    <h4>Контакты</h4>
+                    <p>
+                      Адрес, телефон и электронная почта церкви.
+                    </p>
+                  </article>
+          
+                  <article class="structure-card">
+                    <h4>Социальные сети</h4>
+                    <p>
+                      Ссылки на официальные страницы церкви
+                      в социальных сетях и мессенджерах.
+                    </p>
+                  </article>
+          
+                  <article class="structure-card">
+                    <h4>Служебные ссылки</h4>
+                    <p>
+                      Политика конфиденциальности,
+                      обработка персональных данных и другие документы.
+                    </p>
+                  </article>
+          
+                </div>
+          
+              </section>
+          
+              <section class="content-block">
+          
+                <h3>
+                  Навигация в футере
+                </h3>
+          
+                <p>
+                  Ссылки должны быть сгруппированы по смыслу,
+                  чтобы посетитель мог быстро найти нужный раздел.
+                </p>
+          
+                <ul class="requirements-list">
+                  <li>о церкви;</li>
+                  <li>служения;</li>
+                  <li>новости;</li>
+                  <li>события;</li>
+                  <li>проповеди;</li>
+                  <li>трансляции;</li>
+                  <li>расписание;</li>
+                  <li>контакты;</li>
+                  <li>пожертвования;</li>
+                  <li>молитвенные нужды.</li>
+                </ul>
+          
+              </section>
+          
+              <section class="content-block">
+          
+                <h3>
+                  Нижняя строка футера
+                </h3>
+          
+                <p>
+                  В самой нижней части футера размещается служебная информация,
+                  которая не должна отвлекать от основного содержимого.
+                </p>
+          
+                <ul class="requirements-list">
+                  <li>название организации;</li>
+                  <li>текущий год;</li>
+                  <li>уведомление о правах на материалы;</li>
+                  <li>ссылка на политику конфиденциальности;</li>
+                  <li>ссылка на согласие на обработку персональных данных;</li>
+                  <li>при необходимости — сведения о разработчике сайта.</li>
+                </ul>
+          
+              </section>
+          
+              <section class="content-block">
+          
+                <h3>
+                  Поведение ссылок
+                </h3>
+          
+                <ul class="requirements-list">
+                  <li>
+                    внутренние ссылки открываются в текущей вкладке;
+                  </li>
+                  <li>
+                    внешние социальные ссылки могут открываться
+                    в новой вкладке;
+                  </li>
+                  <li>
+                    номер телефона позволяет совершить звонок;
+                  </li>
+                  <li>
+                    электронная почта открывает форму нового письма;
+                  </li>
+                  <li>
+                    логотип возвращает пользователя на главную страницу;
+                  </li>
+                  <li>
+                    все интерактивные элементы доступны с клавиатуры.
+                  </li>
+                </ul>
+          
+              </section>
+          
+              <section class="content-block">
+          
+                <h3>
+                  Версия для компьютера
+                </h3>
+          
+                <p>
+                  На широких экранах содержимое футера распределяется
+                  по нескольким колонкам.
+                </p>
+          
+                <ul class="requirements-list">
+                  <li>логотип и описание располагаются отдельным блоком;</li>
+                  <li>ссылки группируются по разделам;</li>
+                  <li>контакты хорошо заметны;</li>
+                  <li>между колонками сохраняются достаточные интервалы;</li>
+                  <li>нижняя служебная строка отделяется визуально.</li>
+                </ul>
+          
+              </section>
+          
+              <section class="content-block">
+          
+                <h3>
+                  Мобильная версия
+                </h3>
+          
+                <p>
+                  На смартфонах все блоки футера располагаются вертикально
+                  и занимают всю доступную ширину.
+                </p>
+          
+                <ul class="requirements-list">
+                  <li>ссылки имеют крупную область нажатия;</li>
+                  <li>колонки перестраиваются в одну последовательность;</li>
+                  <li>контакты остаются легко читаемыми;</li>
+                  <li>социальные ссылки удобно нажимаются пальцем;</li>
+                  <li>служебная информация не выходит за пределы экрана;</li>
+                  <li>горизонтальная прокрутка отсутствует.</li>
+                </ul>
+          
+              </section>
+          
+              <section class="content-block">
+          
+                <h3>
+                  Ожидаемый результат
+                </h3>
+          
+                <p>
+                  На любой странице посетитель сможет быстро перейти
+                  к важным разделам сайта, найти контакты церкви
+                  и открыть официальные страницы в социальных сетях.
+                </p>
+          
+              </section>
+          
+            </div>
+          
+            <footer class="document-section__footer">
+          
+              <a class="section-link" href="#additional-pages">
+                ← Предыдущий раздел
+              </a>
+          
+              <a class="section-link section-link--next" href="#cover">
+                Вернуться к началу ↑
+              </a>
+          
+            </footer>
+          
+          </section>
+    
+        </article>
+    
+      </div>
+    
+    </section>
+
+    </div>
+
+  </main>
+
+  <footer class="site-footer">
+  </footer>
+
+  <button id="scrollTopButton" aria-label="Наверх">
+    ↑
+  </button>
+
+  <script src="script.js"></script>
+
+</body>
+
+</html>
