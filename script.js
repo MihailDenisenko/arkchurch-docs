@@ -715,46 +715,120 @@ document.addEventListener("DOMContentLoaded", () => {
 
     lightboxImage.addEventListener("pointercancel", stopDragging);
 
-    function getTouchDistance(touches) {
-      const firstTouch = touches[0];
-      const secondTouch = touches[1];
+    /* ==================================================
+   Перетаскивание и масштабирование изображения
+   ================================================== */
+
+    const activePointers = new Map();
+
+    let pointerStartDistance = 0;
+    let pointerStartScale = 1;
+    let pointerStartTranslateX = 0;
+    let pointerStartTranslateY = 0;
+    let pointerStartCenterX = 0;
+    let pointerStartCenterY = 0;
+
+    function getPointersDistance() {
+      const pointers = Array.from(activePointers.values());
+
+      if (pointers.length < 2) {
+        return 0;
+      }
+
+      const firstPointer = pointers[0];
+      const secondPointer = pointers[1];
 
       return Math.hypot(
-        secondTouch.clientX - firstTouch.clientX,
-        secondTouch.clientY - firstTouch.clientY,
+        secondPointer.x - firstPointer.x,
+        secondPointer.y - firstPointer.y,
       );
     }
 
-    lightboxImage.addEventListener(
-      "touchstart",
-      (event) => {
-        if (event.touches.length !== 2) {
-          return;
-        }
+    function getPointersCenter() {
+      const pointers = Array.from(activePointers.values());
 
-        pinchStartDistance = getTouchDistance(event.touches);
+      if (pointers.length < 2) {
+        return {
+          x: 0,
+          y: 0,
+        };
+      }
 
-        pinchStartScale = scale;
-      },
-      {
-        passive: true,
-      },
-    );
+      return {
+        x: (pointers[0].x + pointers[1].x) / 2,
+        y: (pointers[0].y + pointers[1].y) / 2,
+      };
+    }
 
-    lightboxImage.addEventListener(
-      "touchmove",
-      (event) => {
-        if (event.touches.length !== 2 || pinchStartDistance <= 0) {
-          return;
-        }
+    lightboxImage.addEventListener("pointerdown", (event) => {
+      event.preventDefault();
 
+      activePointers.set(event.pointerId, {
+        x: event.clientX,
+        y: event.clientY,
+      });
+
+      lightboxImage.setPointerCapture(event.pointerId);
+
+      if (activePointers.size === 1 && scale > 1) {
+        isDragging = true;
+
+        dragStartX = event.clientX - translateX;
+        dragStartY = event.clientY - translateY;
+
+        lightboxImage.classList.add("is-dragging");
+      }
+
+      if (activePointers.size === 2) {
+        isDragging = false;
+        lightboxImage.classList.remove("is-dragging");
+
+        pointerStartDistance = getPointersDistance();
+        pointerStartScale = scale;
+
+        pointerStartTranslateX = translateX;
+        pointerStartTranslateY = translateY;
+
+        const center = getPointersCenter();
+
+        pointerStartCenterX = center.x;
+        pointerStartCenterY = center.y;
+      }
+    });
+
+    lightboxImage.addEventListener("pointermove", (event) => {
+      if (!activePointers.has(event.pointerId)) {
+        return;
+      }
+
+      activePointers.set(event.pointerId, {
+        x: event.clientX,
+        y: event.clientY,
+      });
+
+      if (activePointers.size === 1 && isDragging && scale > 1) {
+        translateX = event.clientX - dragStartX;
+        translateY = event.clientY - dragStartY;
+
+        applyImageTransform();
+        return;
+      }
+
+      if (activePointers.size === 2 && pointerStartDistance > 0) {
         event.preventDefault();
 
-        const currentDistance = getTouchDistance(event.touches);
+        const currentDistance = getPointersDistance();
+        const currentCenter = getPointersCenter();
 
         scale = clampScale(
-          pinchStartScale * (currentDistance / pinchStartDistance),
+          pointerStartScale * (currentDistance / pointerStartDistance),
         );
+
+        translateX =
+          pointerStartTranslateX + (currentCenter.x - pointerStartCenterX);
+
+        translateY =
+          pointerStartTranslateY + (currentCenter.y - pointerStartCenterY);
 
         if (scale === 1) {
           translateX = 0;
@@ -762,15 +836,53 @@ document.addEventListener("DOMContentLoaded", () => {
         }
 
         applyImageTransform();
-      },
-      {
-        passive: false,
-      },
-    );
+      }
+    });
 
-    lightboxImage.addEventListener("touchend", () => {
-      pinchStartDistance = 0;
-      pinchStartScale = scale;
+    function removeActivePointer(event) {
+      activePointers.delete(event.pointerId);
+
+      if (lightboxImage.hasPointerCapture(event.pointerId)) {
+        lightboxImage.releasePointerCapture(event.pointerId);
+      }
+
+      if (activePointers.size === 0) {
+        isDragging = false;
+        pointerStartDistance = 0;
+
+        lightboxImage.classList.remove("is-dragging");
+        return;
+      }
+
+      if (activePointers.size === 1) {
+        const remainingPointer = Array.from(activePointers.values())[0];
+
+        if (scale > 1) {
+          isDragging = true;
+
+          dragStartX = remainingPointer.x - translateX;
+          dragStartY = remainingPointer.y - translateY;
+
+          lightboxImage.classList.add("is-dragging");
+        }
+
+        pointerStartDistance = 0;
+      }
+    }
+
+    lightboxImage.addEventListener("pointerup", removeActivePointer);
+
+    lightboxImage.addEventListener("pointercancel", removeActivePointer);
+
+    lightboxImage.addEventListener("lostpointercapture", (event) => {
+      activePointers.delete(event.pointerId);
+
+      if (activePointers.size === 0) {
+        isDragging = false;
+        pointerStartDistance = 0;
+
+        lightboxImage.classList.remove("is-dragging");
+      }
     });
 
     document.addEventListener("keydown", (event) => {

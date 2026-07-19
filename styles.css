@@ -1228,3 +1228,14 @@ button {
         background-clip: padding-box;
     }
 }
+
+.lightbox__image {
+    touch-action: none;
+    user-select: none;
+    -webkit-user-select: none;
+    -webkit-user-drag: none;
+}
+
+.lightbox__image.is-dragging {
+    cursor: grabbing;
+}
